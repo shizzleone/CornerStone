@@ -1,0 +1,158 @@
+/* Panora Widget Tokens & Bento Grid Layout — Mapped to Cornerstone Design System */
+
+:root,
+[data-theme="light"] {
+  --widget-page: var(--cs-background-1);
+  --widget-surface: var(--cs-background-base);
+  --widget-ring: var(--cs-border-1);
+  --chip-bg: var(--cs-background-primary);
+  --chip-fg: var(--cs-label-inverse);
+
+  /* Map Panora / Ant semantic vars directly to Cornerstone Light tokens */
+  --ant-color-text: var(--cs-label-primary);
+  --ant-color-text-heading: var(--cs-label-primary);
+  --ant-color-text-secondary: var(--cs-label-secondary);
+  --ant-color-text-tertiary: var(--cs-label-tertiary);
+  --ant-color-text-quaternary: var(--cs-label-tertiary);
+  --ant-color-fill: rgba(0, 0, 0, 0.10);
+  --ant-color-fill-secondary: var(--cs-layer-primary-2-default, rgba(0, 0, 0, 0.06));
+  --ant-color-fill-tertiary: var(--cs-layer-primary-1-default, rgba(0, 0, 0, 0.04));
+  --ant-color-fill-quaternary: rgba(0, 0, 0, 0.025);
+  --ant-color-border: var(--cs-border-1);
+  --ant-color-border-secondary: var(--cs-border-1);
+  --ant-color-split: var(--cs-border-1);
+  --ant-volcano-6: var(--cs-utility-orange-color, #ea580c);
+
+  --ios-blue: var(--cs-button-accent-fill-default, #004cff);
+  --ios-green: var(--cs-utility-green-color, #16a34a);
+  --ios-red: var(--cs-utility-red-color, #dc2626);
+  --ios-orange: var(--cs-utility-orange-color, #ea580c);
+  --ios-yellow: #eab308;
+  --ios-purple: var(--cs-utility-purple-color, #9333ea);
+  --ios-pink: #db2777;
+  --ios-teal: #0891b2;
+  --ios-indigo: #4f46e5;
+  --ios-mint: #0d9488;
+}
+
+[data-theme="dark"] {
+  --widget-page: var(--cs-background-1);
+  --widget-surface: var(--cs-background-base);
+  --widget-ring: var(--cs-border-1);
+  --chip-bg: var(--cs-background-primary);
+  --chip-fg: var(--cs-label-inverse);
+
+  /* Map Panora / Ant semantic vars directly to Cornerstone Dark tokens */
+  --ant-color-text: var(--cs-label-primary);
+  --ant-color-text-heading: var(--cs-label-primary);
+  --ant-color-text-secondary: var(--cs-label-secondary);
+  --ant-color-text-tertiary: var(--cs-label-tertiary);
+  --ant-color-text-quaternary: var(--cs-label-tertiary);
+  --ant-color-fill: rgba(255, 255, 255, 0.14);
+  --ant-color-fill-secondary: var(--cs-layer-primary-2-default, rgba(255, 255, 255, 0.09));
+  --ant-color-fill-tertiary: var(--cs-layer-primary-1-default, rgba(255, 255, 255, 0.05));
+  --ant-color-fill-quaternary: rgba(255, 255, 255, 0.03);
+  --ant-color-border: var(--cs-border-1);
+  --ant-color-border-secondary: var(--cs-border-1);
+  --ant-color-split: var(--cs-border-1);
+  --ant-volcano-6: var(--cs-utility-orange-color, #f97316);
+
+  --ios-blue: var(--cs-button-accent-fill-default, #3b82f6);
+  --ios-green: var(--cs-utility-green-color, #22c55e);
+  --ios-red: var(--cs-utility-red-color, #ef4444);
+  --ios-orange: var(--cs-utility-orange-color, #f97316);
+  --ios-yellow: #facc15;
+  --ios-purple: var(--cs-utility-purple-color, #a855f7);
+  --ios-pink: #f43f5e;
+  --ios-teal: #22d3ee;
+  --ios-indigo: #818cf8;
+  --ios-mint: #2dd4bf;
+}
+
+@theme inline {
+  --color-ios-blue: var(--ios-blue);
+  --color-ios-green: var(--ios-green);
+  --color-ios-red: var(--ios-red);
+  --color-ios-orange: var(--ios-orange);
+  --color-ios-yellow: var(--ios-yellow);
+  --color-ios-purple: var(--ios-purple);
+  --color-ios-pink: var(--ios-pink);
+  --color-ios-teal: var(--ios-teal);
+  --color-ios-indigo: var(--ios-indigo);
+  --color-ios-mint: var(--ios-mint);
+  --color-widget-page: var(--widget-page);
+  --color-widget-surface: var(--widget-surface);
+  --color-widget-ring: var(--widget-ring);
+  --color-heading: var(--cs-label-primary);
+  --color-secondary: var(--cs-label-secondary);
+  --color-tertiary: var(--cs-label-tertiary);
+  --color-quaternary: var(--cs-label-tertiary);
+  --color-fill: var(--ant-color-fill);
+  --color-fill-secondary: var(--ant-color-fill-secondary);
+  --color-fill-tertiary: var(--ant-color-fill-tertiary);
+  --color-fill-quaternary: var(--ant-color-fill-quaternary);
+  --color-split: var(--cs-border-1);
+}
+
+.bg-ios-green-deep { background-color: color-mix(in oklab, var(--ios-green), black 32%); }
+.bg-ios-orange-deep { background-color: color-mix(in oklab, var(--ios-orange), black 28%); }
+.bg-ios-yellow-deep { background-color: color-mix(in oklab, var(--ios-yellow), black 42%); }
+.bg-ios-teal-deep { background-color: color-mix(in oklab, var(--ios-teal), black 32%); }
+.bg-ios-mint-deep { background-color: color-mix(in oklab, var(--ios-mint), black 40%); }
+
+.ring-sel { --tw-ring-color: rgb(0 0 0 / 0.28); }
+[data-theme="dark"] .ring-sel { --tw-ring-color: rgb(255 255 255 / 0.55); }
+
+/* Full-width Responsive Bento & Shelf Grids (zero empty right space) */
+.shelf-grid {
+  container-type: inline-size;
+  width: 100%;
+}
+.bento,
+.gallery {
+  --cols: 2;
+  display: grid;
+  grid-auto-flow: dense;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  width: 100%;
+}
+.bento {
+  grid-auto-rows: 196px;
+  gap: 16px;
+}
+.gallery {
+  align-items: start;
+  grid-auto-rows: 196px;
+  gap: 52px 16px;
+  padding-bottom: 36px;
+}
+.gallery-box {
+  display: grid;
+  grid-auto-rows: 196px;
+  gap: 16px;
+}
+@container (min-width: 620px) {
+  .gallery {
+    --cols: 3;
+  }
+}
+@container (min-width: 720px) {
+  .bento,
+  .gallery {
+    --cols: 4;
+  }
+  .bento > [style*="--c"] {
+    grid-column-start: var(--c);
+    grid-row-start: var(--r);
+  }
+}
+@container (min-width: 1044px) {
+  .gallery {
+    --cols: 5;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}

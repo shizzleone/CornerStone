@@ -1,0 +1,673 @@
+/* ============================================================================
+ * CORNERSTONE DESIGN SYSTEM — DESIGN TOKENS
+ * Auto-extracted directly from Figma (Cornerstone-Design-System)
+ * DO NOT HARDCODE COLORS, RADII, SPACING, OR TYPOGRAPHY IN APPS.
+ * Always reference var(--cs-*) custom properties or Cornerstone components.
+ * ============================================================================ */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --cs-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --cs-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --cs-density-control-height-sm: 28px;
+  --cs-density-control-height-md: 36px;
+  --cs-density-control-height-lg: 44px;
+  --cs-density-padding-x: 12px;
+  --cs-density-padding-y: 8px;
+  --cs-density-gap: 8px;
+  --cs-density-card-padding: 16px;
+  --cs-density-font-size-body: 14px;
+  --cs-focus-ring: 0 0 0 2px var(--cs-background-base), 0 0 0 4px var(--cs-border-accent);
+  --cs-transition-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --cs-transition-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --cs-transition-slow: 360ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Theme Tokens (Light Mode — 238 Figma variables) */
+  --cs-background-base: #ffffff;
+  --cs-background-1: #fafafa;
+  --cs-background-2: #e5e5e5;
+  --cs-background-3: #cccccc;
+  --cs-background-4: #999999;
+  --cs-background-5: #4d4d4d;
+  --cs-background-primary: #171717;
+  --cs-background-accent: #004cff;
+  --cs-background-accent-light: #99b7ff;
+  --cs-background-inverse: #000000;
+  --cs-layer-accent-1-default: rgba(0, 76, 255, 0.05);
+  --cs-layer-accent-2-default: rgba(0, 76, 255, 0.2);
+  --cs-layer-accent-3-default: #004cff;
+  --cs-layer-accent-1-hover: rgba(0, 76, 255, 0.12);
+  --cs-layer-accent-2-hover: rgba(0, 76, 255, 0.4);
+  --cs-layer-accent-3-hover: rgba(0, 76, 255, 0.8);
+  --cs-layer-accent-1-active: rgba(0, 76, 255, 0.4);
+  --cs-layer-accent-2-active: rgba(0, 76, 255, 0.6);
+  --cs-layer-accent-3-active: rgba(0, 76, 255, 0.9);
+  --cs-layer-accent-disabled: rgba(0, 0, 0, 0.04);
+  --cs-layer-primary-1-default: rgba(0, 0, 0, 0.04);
+  --cs-layer-primary-2-default: rgba(0, 0, 0, 0.1);
+  --cs-layer-primary-3-default: rgba(0, 0, 0, 0.2);
+  --cs-layer-primary-4-default: rgba(0, 0, 0, 0.5);
+  --cs-layer-primary-5-default: rgba(0, 0, 0, 0.7);
+  --cs-layer-primary-primary-default: rgba(0, 0, 0, 0.9);
+  --cs-layer-primary-inverse-default: rgba(255, 255, 255, 0.9);
+  --cs-layer-primary-1-hover: rgba(0, 0, 0, 0.1);
+  --cs-layer-primary-2-hover: rgba(0, 0, 0, 0.2);
+  --cs-layer-primary-3-hover: rgba(0, 0, 0, 0.3);
+  --cs-layer-primary-4-hover: rgba(0, 0, 0, 0.4);
+  --cs-layer-primary-5-hover: rgba(0, 0, 0, 0.6);
+  --cs-layer-primary-primary-hover: rgba(0, 0, 0, 0.8);
+  --cs-layer-primary-inverse-hover: rgba(255, 255, 255, 0.8);
+  --cs-layer-primary-1-active: rgba(0, 0, 0, 0.2);
+  --cs-layer-primary-2-active: rgba(0, 0, 0, 0.4);
+  --cs-layer-primary-3-active: rgba(0, 0, 0, 0.5);
+  --cs-layer-primary-4-active: rgba(0, 0, 0, 0.6);
+  --cs-layer-primary-5-active: rgba(0, 0, 0, 0.7);
+  --cs-layer-primary-primary-active: rgba(0, 0, 0, 0.7);
+  --cs-layer-primary-inverse-active: rgba(255, 255, 255, 0.9);
+  --cs-layer-primary-disabled: rgba(0, 0, 0, 0.1);
+  --cs-border-1: rgba(0, 0, 0, 0.12);
+  --cs-border-2: rgba(0, 0, 0, 0.2);
+  --cs-border-3: rgba(0, 0, 0, 0.3);
+  --cs-label-accent: #004cff;
+  --cs-border-4: rgba(0, 0, 0, 0.5);
+  --cs-label-primary: rgba(0, 0, 0, 0.9);
+  --cs-label-secondary: rgba(0, 0, 0, 0.5);
+  --cs-label-tertiary: rgba(0, 0, 0, 0.3);
+  --cs-label-inverse: rgba(255, 255, 255, 0.9);
+  --cs-label-white: #ffffff;
+  --cs-label-black: #000000;
+  --cs-label-disabled: rgba(0, 0, 0, 0.2);
+  --cs-label-oncolor-disabled: rgba(255, 255, 255, 0.5);
+  --cs-label-error: #ff3b30;
+  --cs-label-visited: #af52de;
+  --cs-border-5: rgba(0, 0, 0, 0.6);
+  --cs-border-primary: rgba(0, 0, 0, 0.9);
+  --cs-border-accent: #004cff;
+  --cs-border-oncolor: rgba(255, 255, 255, 0.2);
+  --cs-border-disabled: rgba(0, 0, 0, 0.04);
+  --cs-border-inverse: rgba(255, 255, 255, 0.9);
+  --cs-border-error: #ff3b30;
+  --cs-button-accent-fill-default: #004cff;
+  --cs-button-accent-fill-hover: #1a5eff;
+  --cs-button-accent-fill-active: #003dcc;
+  --cs-button-accent-light-default: rgba(0, 76, 255, 0.05);
+  --cs-button-accent-light-hover: rgba(0, 76, 255, 0.2);
+  --cs-button-accent-light-active: rgba(0, 76, 255, 0.85);
+  --cs-button-accent-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-accent-subtle-hover: rgba(0, 0, 0, 0.04);
+  --cs-button-accent-subtle-active: rgba(0, 76, 255, 0.85);
+  --cs-button-accent-disabled: #f2f2f2;
+  --cs-button-accent-disabled-subtle: rgba(255, 255, 255, 0);
+  --cs-button-primary-fill-default: #171717;
+  --cs-button-primary-fill-hover: #2e2d2d;
+  --cs-button-primary-fill-active: #171717;
+  --cs-button-primary-light-default: rgba(0, 0, 0, 0.04);
+  --cs-button-primary-light-hover: rgba(0, 0, 0, 0.6);
+  --cs-button-primary-light-active: rgba(0, 0, 0, 0.85);
+  --cs-button-primary-subtle-default: rgba(0, 0, 0, 0);
+  --cs-button-primary-subtle-hover: rgba(0, 0, 0, 0.04);
+  --cs-button-primary-subtle-active: rgba(0, 0, 0, 0.9);
+  --cs-button-primary-disabled: #f2f2f2;
+  --cs-button-primary-disabled-subtle: rgba(255, 255, 255, 0);
+  --cs-button-secondary-fill-default: rgba(0, 0, 0, 0.04);
+  --cs-button-secondary-fill-hover: rgba(0, 0, 0, 0.1);
+  --cs-button-secondary-fill-active: rgba(0, 0, 0, 0.04);
+  --cs-button-secondary-light-default: rgba(255, 255, 255, 0);
+  --cs-button-secondary-light-hover: rgba(0, 0, 0, 0.04);
+  --cs-button-secondary-light-active: rgba(0, 0, 0, 0.04);
+  --cs-button-secondary-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-secondary-subtle-hover: rgba(0, 0, 0, 0);
+  --cs-button-secondary-subtle-active: rgba(0, 0, 0, 0.04);
+  --cs-button-secondary-disabled: #f2f2f2;
+  --cs-button-secondary-disabled-subtle: rgba(255, 255, 255, 0);
+  --cs-button-inverse-fill-default: rgba(255, 255, 255, 0.9);
+  --cs-button-inverse-fill-hover: rgba(255, 255, 255, 0.7);
+  --cs-button-inverse-fill-active: #ffffff;
+  --cs-button-inverse-light-default: rgba(255, 255, 255, 0.05);
+  --cs-button-inverse-light-hover: rgba(255, 255, 255, 0.12);
+  --cs-button-inverse-light-active: #ffffff;
+  --cs-button-inverse-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-inverse-subtle-hover: rgba(255, 255, 255, 0.05);
+  --cs-button-inverse-subtle-active: rgba(255, 255, 255, 0.1);
+  --cs-button-inverse-disabled: rgba(255, 255, 255, 0.1);
+  --cs-button-inverse-disabled-subtle: rgba(255, 255, 255, 0);
+  --cs-button-destructive-fill-default: #ff3b30;
+  --cs-button-destructive-fill-hover: #ff6259;
+  --cs-button-destructive-fill-active: #cc2f26;
+  --cs-button-destructive-light-default: rgba(255, 69, 58, 0.12);
+  --cs-button-destructive-light-hover: rgba(255, 69, 58, 0.3);
+  --cs-button-destructive-light-active: rgba(255, 69, 58, 0.7);
+  --cs-button-destructive-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-destructive-subtle-hover: rgba(255, 69, 58, 0.12);
+  --cs-button-destructive-subtle-active: rgba(255, 69, 58, 0.25);
+  --cs-button-destructive-disabled: #f2f2f2;
+  --cs-button-destructive-disabled-subtle: rgba(255, 255, 255, 0);
+  --cs-background-black-fix: #171717;
+  --cs-background-white-fix: #fafafa;
+  --cs-background-transparent: rgba(255, 255, 255, 0);
+  --cs-field-1: rgba(0, 0, 0, 0.04);
+  --cs-toggle-knob: #ffffff;
+  --cs-toggle-knob-inverse: #ffffff;
+  --cs-toggle-knob-disabled: #ffffff;
+  --cs-toggle-base-default: rgba(0, 0, 0, 0.3);
+  --cs-toggle-base-hover: rgba(0, 0, 0, 0.4);
+  --cs-toggle-base-disabled: rgba(0, 0, 0, 0.12);
+  --cs-toggle-base-active-accent: #004cff;
+  --cs-toggle-base-active-primary: #000000;
+  --cs-field-2: rgba(255, 255, 255, 0.7);
+  --cs-field-3: #ffffff;
+  --cs-field-1-hover: rgba(0, 0, 0, 0.08);
+  --cs-field-2-hover: rgba(255, 255, 255, 0.85);
+  --cs-field-3-hover: rgba(0, 0, 0, 0.04);
+  --cs-field-error: rgba(255, 69, 58, 0.5);
+  --cs-utility-blue-background: #e5f2ff;
+  --cs-utility-blue-color: #007aff;
+  --cs-utility-blue-label: #004999;
+  --cs-utility-blue-hover: #99caff;
+  --cs-utility-green-background: #ebf9ee;
+  --cs-utility-green-color: #2a9f47;
+  --cs-utility-green-label: #155024;
+  --cs-utility-green-hover: #aee9bd;
+  --cs-utility-teal-background: #eaf7f9;
+  --cs-utility-teal-color: #268d9f;
+  --cs-utility-teal-label: #24454e;
+  --cs-utility-teal-hover: #acdfe9;
+  --cs-utility-purple-background: #f7eefc;
+  --cs-utility-purple-color: #af52de;
+  --cs-utility-purple-label: #693185;
+  --cs-utility-purple-hover: #dfbaf2;
+  --cs-utility-rose-background: #ffeaee;
+  --cs-utility-rose-color: #ff2d55;
+  --cs-utility-rose-label: #991b33;
+  --cs-utility-rose-hover: #ffabbb;
+  --cs-utility-red-background: #ffebea;
+  --cs-utility-red-color: #ff3b30;
+  --cs-utility-red-label: #cc2f26;
+  --cs-utility-red-hover: #ffb1ac;
+  --cs-utility-orange-background: #fff4e5;
+  --cs-utility-orange-color: #ffa01a;
+  --cs-utility-orange-label: #995900;
+  --cs-utility-orange-hover: #ffd599;
+  --cs-utility-yellow-background: #fffae5;
+  --cs-utility-yellow-color: #ffd11a;
+  --cs-utility-yellow-label: #665200;
+  --cs-utility-yellow-hover: #ffeb99;
+  --cs-utility-gray-background: #f2f2f2;
+  --cs-utility-gray-color: #808080;
+  --cs-utility-gray-label: #4d4d4d;
+  --cs-utility-gray-hover: #e5e5e5;
+  --cs-miscellaneous-focus-default: #004cff;
+  --cs-miscellaneous-focus-inset: #ffffff;
+  --cs-miscellaneous-focus-inverse: #ffffff;
+  --cs-miscellaneous-semantic-error: #ff3b30;
+  --cs-miscellaneous-others-interactive: #004cff;
+  --cs-miscellaneous-others-highlight: rgba(0, 76, 255, 0.1);
+  --cs-miscellaneous-others-overlay: rgba(0, 0, 0, 0.25);
+  --cs-miscellaneous-others-overlay-inverse: rgba(255, 255, 255, 0.25);
+  --cs-miscellaneous-others-skeleton-element: #cccccc;
+  --cs-miscellaneous-others-skeleton-background: #e5e5e5;
+  --cs-miscellaneous-semantic-success: #2a9f47;
+  --cs-miscellaneous-semantic-warning: #e5b800;
+  --cs-miscellaneous-semantic-info: #3395ff;
+  --cs-mode: Light;
+  --cs-button-accent-label-hover: #0049f4;
+  --cs-button-white-fill-default: rgba(255, 255, 255, 0.7);
+  --cs-button-white-fill-hover: rgba(255, 255, 255, 0.9);
+  --cs-button-white-fill-active: #ffffff;
+  --cs-button-white-fill-disabled: rgba(255, 255, 255, 0.1);
+  --cs-button-gray-fill-hover: rgba(0, 0, 0, 0.2);
+  --cs-button-gray-fill-active: rgba(0, 0, 0, 0.5);
+  --cs-button-gray-text-disabled: rgba(0, 0, 0, 0.25);
+  --cs-button-subtle-fixed-fill-default: rgba(255, 255, 255, 0.05);
+  --cs-button-subtle-fixed-fill-hover: rgba(255, 255, 255, 0.3);
+  --cs-button-subtle-fixed-ghost-fill-hover: rgba(255, 255, 255, 0.05);
+  --cs-button-subtle-fixed-fill-active: rgba(255, 255, 255, 0.5);
+  --cs-button-subtle-fixed-ghost-fill-active: rgba(255, 255, 255, 0.3);
+  --cs-button-subtle-fixed-fill-disabled: rgba(255, 255, 255, 0.05);
+  --cs-field-oncolor-disabled: rgba(255, 255, 255, 0.2);
+  --cs-button-tile-hazy-accent-fill-hover: rgba(255, 255, 255, 0.7);
+  --cs-button-tile-hazy-accent-fill-default: rgba(255, 255, 255, 0.85);
+  --cs-button-tile-hazy-primary-fill-hover: rgba(255, 255, 255, 0.4);
+  --cs-button-tile-hazy-primary-fill-default: rgba(255, 255, 255, 0.1);
+  --cs-button-tile-hazy-secondary-fill-hover: rgba(0, 0, 0, 0.2);
+  --cs-button-tile-hazy-primary-fill-active: rgba(255, 255, 255, 0.85);
+  --cs-button-tile-hazy-secondary-fill-active: rgba(0, 0, 0, 0.6);
+  --cs-control-oncolor-fill-default: rgba(255, 255, 255, 0.2);
+  --cs-control-oncolor-stroke: rgba(255, 255, 255, 0.8);
+  --cs-control-oncolor-fill-disabled: rgba(255, 255, 255, 0.1);
+  --cs-control-oncolor-fill-hover: rgba(255, 255, 255, 0.4);
+  --cs-alerts-elevation-ambient: rgba(0, 0, 0, 0.03);
+  --cs-alerts-elevation-key: rgba(0, 0, 0, 0.08);
+  --cs-media-glass-light-transparent: rgba(255, 255, 255, 0);
+  --cs-icon-primary: #000000;
+  --cs-media-glass-light-opaque: #ffffff;
+  --cs-control-oncolor-toggle-disabled: rgba(255, 255, 255, 0.12);
+  --cs-media-glass-dark-transparent: rgba(0, 0, 0, 0);
+  --cs-media-glass-dark-opaque: #000000;
+  --cs-media-scrim-opaque: #000000;
+  --cs-media-scrim-transparent: rgba(0, 0, 0, 0);
+  --cs-media-scrim-subtle: rgba(0, 0, 0, 0.2);
+  --cs-border-section-default: #000000;
+  --cs-media-background-base: #000000;
+
+  /* Radius, Spacing & Stroke Tokens */
+  --cs-radius-none: 0px;
+  --cs-radius-xsmall: 4px;
+  --cs-radius-small: 8px;
+  --cs-radius-medium: 12px;
+  --cs-radius-large: 16px;
+  --cs-radius-xlarge: 20px;
+  --cs-radius-xxlarge: 24px;
+  --cs-radius-huge: 32px;
+  --cs-radius-massive: 40px;
+  --cs-radius-gigantic: 48px;
+  --cs-radius-full: 9999px;
+  --cs-space-none: 0px;
+  --cs-space-xsmall: 4px;
+  --cs-space-small: 8px;
+  --cs-space-medium: 12px;
+  --cs-space-large: 16px;
+  --cs-space-xlarge: 20px;
+  --cs-space-xxlarge: 24px;
+  --cs-space-huge: 32px;
+  --cs-space-massive: 40px;
+  --cs-space-gigantic: 48px;
+  --cs-space-vast: 96px;
+  --cs-space-web-margin-s: 126px;
+  --cs-space-web-margin-m: 140px;
+  --cs-space-web-margin-l: 266px;
+  --cs-space-web-margin-xl: 290px;
+  --cs-stroke-none: 0px;
+  --cs-stroke-thinnest: 0.5px;
+  --cs-stroke-thinner: 1px;
+  --cs-stroke-thin: 1.5px;
+  --cs-stroke-regular: 2px;
+  --cs-stroke-thick: 3px;
+  --cs-stroke-thicker: 4px;
+  --cs-stroke-thickest: 6px;
+
+  /* Elevation Shadows & Backdrop Blurs */
+  --cs-shadow-xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+  --cs-shadow-sm: 0px 1px 2px 0px rgba(0, 0, 0, 0.06), 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+  --cs-shadow-md: 0px 2px 4px -2px rgba(0, 0, 0, 0.06), 0px 4px 8px -2px rgba(0, 0, 0, 0.1);
+  --cs-shadow-menu: 0px 2px 6px 0px rgba(0, 0, 0, 0.3);
+  --cs-shadow-lg: 0px 4px 6px -2px rgba(0, 0, 0, 0.03), 0px 12px 16px -4px rgba(0, 0, 0, 0.08);
+  --cs-shadow-xl: 0px 2px 8px -4px rgba(0, 0, 0, 0.03), 0px 12px 24px -4px rgba(0, 0, 0, 0.12);
+  --cs-shadow-2xl: 0px 24px 48px -12px rgba(0, 0, 0, 0.4);
+  --cs-blur-xs: 8px;
+  --cs-blur-sm: 16px;
+  --cs-blur-md: 32px;
+  --cs-blur-lg: 64px;
+  --cs-blur-xl: 128px;
+  --cs-blur-2xl: 256px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Theme Tokens (Dark Mode — 238 Figma variables) */
+  --cs-background-base: #000000;
+  --cs-background-1: #171717;
+  --cs-background-2: #2e2d2d;
+  --cs-background-3: #4d4d4d;
+  --cs-background-4: #666666;
+  --cs-background-5: #e5e5e5;
+  --cs-background-primary: #fafafa;
+  --cs-background-accent: #004cff;
+  --cs-background-accent-light: #001e66;
+  --cs-background-inverse: #ffffff;
+  --cs-layer-accent-1-default: rgba(0, 76, 255, 0.2);
+  --cs-layer-accent-2-default: rgba(0, 76, 255, 0.55);
+  --cs-layer-accent-3-default: #004cff;
+  --cs-layer-accent-1-hover: rgba(0, 76, 255, 0.4);
+  --cs-layer-accent-2-hover: rgba(0, 76, 255, 0.7);
+  --cs-layer-accent-3-hover: rgba(0, 76, 255, 0.7);
+  --cs-layer-accent-1-active: rgba(0, 76, 255, 0.7);
+  --cs-layer-accent-2-active: rgba(0, 76, 255, 0.8);
+  --cs-layer-accent-3-active: rgba(0, 76, 255, 0.9);
+  --cs-layer-accent-disabled: rgba(255, 255, 255, 0.1);
+  --cs-layer-primary-1-default: rgba(255, 255, 255, 0.1);
+  --cs-layer-primary-2-default: rgba(255, 255, 255, 0.2);
+  --cs-layer-primary-3-default: rgba(255, 255, 255, 0.3);
+  --cs-layer-primary-4-default: rgba(255, 255, 255, 0.6);
+  --cs-layer-primary-5-default: rgba(255, 255, 255, 0.8);
+  --cs-layer-primary-primary-default: rgba(255, 255, 255, 0.9);
+  --cs-layer-primary-inverse-default: rgba(0, 0, 0, 0.9);
+  --cs-layer-primary-1-hover: rgba(255, 255, 255, 0.2);
+  --cs-layer-primary-2-hover: rgba(255, 255, 255, 0.3);
+  --cs-layer-primary-3-hover: rgba(255, 255, 255, 0.4);
+  --cs-layer-primary-4-hover: rgba(255, 255, 255, 0.7);
+  --cs-layer-primary-5-hover: rgba(255, 255, 255, 0.9);
+  --cs-layer-primary-primary-hover: rgba(255, 255, 255, 0.8);
+  --cs-layer-primary-inverse-hover: rgba(0, 0, 0, 0.8);
+  --cs-layer-primary-1-active: rgba(255, 255, 255, 0.2);
+  --cs-layer-primary-2-active: rgba(255, 255, 255, 0.3);
+  --cs-layer-primary-3-active: rgba(255, 255, 255, 0.5);
+  --cs-layer-primary-4-active: rgba(255, 255, 255, 0.6);
+  --cs-layer-primary-5-active: rgba(255, 255, 255, 0.8);
+  --cs-layer-primary-primary-active: rgba(255, 255, 255, 0.7);
+  --cs-layer-primary-inverse-active: rgba(0, 0, 0, 0.9);
+  --cs-layer-primary-disabled: rgba(255, 255, 255, 0.1);
+  --cs-border-1: rgba(255, 255, 255, 0.2);
+  --cs-border-2: rgba(255, 255, 255, 0.3);
+  --cs-border-3: rgba(255, 255, 255, 0.5);
+  --cs-label-accent: #1a5eff;
+  --cs-border-4: rgba(255, 255, 255, 0.7);
+  --cs-label-primary: rgba(255, 255, 255, 0.9);
+  --cs-label-secondary: rgba(255, 255, 255, 0.5);
+  --cs-label-tertiary: rgba(255, 255, 255, 0.3);
+  --cs-label-inverse: rgba(0, 0, 0, 0.85);
+  --cs-label-white: #ffffff;
+  --cs-label-black: #000000;
+  --cs-label-disabled: rgba(255, 255, 255, 0.2);
+  --cs-label-oncolor-disabled: rgba(255, 255, 255, 0.5);
+  --cs-label-error: #ff6259;
+  --cs-label-visited: #bf75e5;
+  --cs-border-5: rgba(255, 255, 255, 0.8);
+  --cs-border-primary: rgba(255, 255, 255, 0.9);
+  --cs-border-accent: #1a5eff;
+  --cs-border-oncolor: rgba(255, 255, 255, 0.2);
+  --cs-border-disabled: rgba(255, 255, 255, 0.1);
+  --cs-border-inverse: rgba(0, 0, 0, 0.9);
+  --cs-border-error: #ff3b30;
+  --cs-button-accent-fill-default: #004cff;
+  --cs-button-accent-fill-hover: #1a5eff;
+  --cs-button-accent-fill-active: #003dcc;
+  --cs-button-accent-light-default: rgba(0, 76, 255, 0.1);
+  --cs-button-accent-light-hover: rgba(0, 76, 255, 0.2);
+  --cs-button-accent-light-active: rgba(0, 76, 255, 0.85);
+  --cs-button-accent-subtle-default: rgba(0, 0, 0, 0);
+  --cs-button-accent-subtle-hover: rgba(255, 255, 255, 0.1);
+  --cs-button-accent-subtle-active: rgba(0, 76, 255, 0.85);
+  --cs-button-accent-disabled: #2e2d2d;
+  --cs-button-accent-disabled-subtle: rgba(0, 0, 0, 0);
+  --cs-button-primary-fill-default: #fafafa;
+  --cs-button-primary-fill-hover: #f2f2f2;
+  --cs-button-primary-fill-active: #e5e5e5;
+  --cs-button-primary-light-default: rgba(255, 255, 255, 0.1);
+  --cs-button-primary-light-hover: rgba(255, 255, 255, 0.7);
+  --cs-button-primary-light-active: rgba(255, 255, 255, 0.85);
+  --cs-button-primary-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-primary-subtle-hover: rgba(255, 255, 255, 0.1);
+  --cs-button-primary-subtle-active: rgba(255, 255, 255, 0.9);
+  --cs-button-primary-disabled: #2e2d2d;
+  --cs-button-primary-disabled-subtle: rgba(0, 0, 0, 0);
+  --cs-button-secondary-fill-default: rgba(255, 255, 255, 0.12);
+  --cs-button-secondary-fill-hover: rgba(255, 255, 255, 0.25);
+  --cs-button-secondary-fill-active: rgba(255, 255, 255, 0.12);
+  --cs-button-secondary-light-default: rgba(255, 255, 255, 0);
+  --cs-button-secondary-light-hover: rgba(255, 255, 255, 0.1);
+  --cs-button-secondary-light-active: rgba(255, 255, 255, 0.2);
+  --cs-button-secondary-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-secondary-subtle-hover: rgba(255, 255, 255, 0);
+  --cs-button-secondary-subtle-active: rgba(255, 255, 255, 0.2);
+  --cs-button-secondary-disabled: #2e2d2d;
+  --cs-button-secondary-disabled-subtle: rgba(0, 0, 0, 0);
+  --cs-button-inverse-fill-default: rgba(0, 0, 0, 0.9);
+  --cs-button-inverse-fill-hover: rgba(0, 0, 0, 0.7);
+  --cs-button-inverse-fill-active: #000000;
+  --cs-button-inverse-light-default: rgba(0, 0, 0, 0.1);
+  --cs-button-inverse-light-hover: rgba(0, 0, 0, 0.2);
+  --cs-button-inverse-light-active: #000000;
+  --cs-button-inverse-subtle-default: rgba(255, 255, 255, 0);
+  --cs-button-inverse-subtle-hover: rgba(0, 0, 0, 0.04);
+  --cs-button-inverse-subtle-active: rgba(0, 0, 0, 0.1);
+  --cs-button-inverse-disabled: rgba(0, 0, 0, 0.1);
+  --cs-button-inverse-disabled-subtle: rgba(0, 0, 0, 0);
+  --cs-button-destructive-fill-default: #cc2f26;
+  --cs-button-destructive-fill-hover: #ff3b30;
+  --cs-button-destructive-fill-active: #99231d;
+  --cs-button-destructive-light-default: rgba(255, 69, 58, 0.2);
+  --cs-button-destructive-light-hover: rgba(255, 69, 58, 0.4);
+  --cs-button-destructive-light-active: rgba(255, 69, 58, 0.8);
+  --cs-button-destructive-subtle-default: rgba(0, 0, 0, 0);
+  --cs-button-destructive-subtle-hover: rgba(255, 69, 58, 0.2);
+  --cs-button-destructive-subtle-active: rgba(255, 69, 58, 0.3);
+  --cs-button-destructive-disabled: #2e2d2d;
+  --cs-button-destructive-disabled-subtle: rgba(0, 0, 0, 0);
+  --cs-background-black-fix: #171717;
+  --cs-background-white-fix: #fafafa;
+  --cs-background-transparent: rgba(0, 0, 0, 0);
+  --cs-field-1: rgba(255, 255, 255, 0.1);
+  --cs-toggle-knob: #ffffff;
+  --cs-toggle-knob-inverse: #000000;
+  --cs-toggle-knob-disabled: rgba(255, 255, 255, 0.2);
+  --cs-toggle-base-default: rgba(255, 255, 255, 0.3);
+  --cs-toggle-base-hover: rgba(255, 255, 255, 0.4);
+  --cs-toggle-base-disabled: rgba(255, 255, 255, 0.12);
+  --cs-toggle-base-active-accent: #004cff;
+  --cs-toggle-base-active-primary: #ffffff;
+  --cs-field-2: rgba(255, 255, 255, 0.1);
+  --cs-field-3: #000000;
+  --cs-field-1-hover: rgba(255, 255, 255, 0.12);
+  --cs-field-2-hover: rgba(255, 255, 255, 0.12);
+  --cs-field-3-hover: rgba(255, 255, 255, 0.05);
+  --cs-field-error: rgba(255, 69, 58, 0.5);
+  --cs-utility-blue-background: #001833;
+  --cs-utility-blue-color: #007aff;
+  --cs-utility-blue-label: #99caff;
+  --cs-utility-blue-hover: #004999;
+  --cs-utility-green-background: #0a2812;
+  --cs-utility-green-color: #5dd27a;
+  --cs-utility-green-label: #aee9bd;
+  --cs-utility-green-hover: #1f7735;
+  --cs-utility-teal-background: #122327;
+  --cs-utility-teal-color: #59c0d2;
+  --cs-utility-teal-label: #acdfe9;
+  --cs-utility-teal-hover: #1d6a77;
+  --cs-utility-purple-background: #23102c;
+  --cs-utility-purple-color: #bf75e5;
+  --cs-utility-purple-label: #dfbaf2;
+  --cs-utility-purple-hover: #8c42b2;
+  --cs-utility-rose-background: #330911;
+  --cs-utility-rose-color: #ff5777;
+  --cs-utility-rose-label: #ffabbb;
+  --cs-utility-rose-hover: #cc2444;
+  --cs-utility-red-background: #330c0a;
+  --cs-utility-red-color: #ff6259;
+  --cs-utility-red-label: #ffb1ac;
+  --cs-utility-red-hover: #99231d;
+  --cs-utility-orange-background: #331e00;
+  --cs-utility-orange-color: #ffa01a;
+  --cs-utility-orange-label: #ffd599;
+  --cs-utility-orange-hover: #995900;
+  --cs-utility-yellow-background: #332900;
+  --cs-utility-yellow-color: #ffd11a;
+  --cs-utility-yellow-label: #ffeb99;
+  --cs-utility-yellow-hover: #cca300;
+  --cs-utility-gray-background: #2e2d2d;
+  --cs-utility-gray-color: #b2b2b2;
+  --cs-utility-gray-label: #e5e5e5;
+  --cs-utility-gray-hover: #808080;
+  --cs-miscellaneous-focus-default: #ffffff;
+  --cs-miscellaneous-focus-inset: #171717;
+  --cs-miscellaneous-focus-inverse: #004cff;
+  --cs-miscellaneous-semantic-error: #ff3b30;
+  --cs-miscellaneous-others-interactive: #004cff;
+  --cs-miscellaneous-others-highlight: rgba(0, 76, 255, 0.7);
+  --cs-miscellaneous-others-overlay: rgba(255, 255, 255, 0.25);
+  --cs-miscellaneous-others-overlay-inverse: rgba(0, 0, 0, 0.25);
+  --cs-miscellaneous-others-skeleton-element: #666666;
+  --cs-miscellaneous-others-skeleton-background: #999999;
+  --cs-miscellaneous-semantic-success: #34c759;
+  --cs-miscellaneous-semantic-warning: #ffd11a;
+  --cs-miscellaneous-semantic-info: #3395ff;
+  --cs-mode: Dark;
+  --cs-button-accent-label-hover: #1a5eff;
+  --cs-button-white-fill-default: rgba(255, 255, 255, 0.7);
+  --cs-button-white-fill-hover: rgba(255, 255, 255, 0.9);
+  --cs-button-white-fill-active: #ffffff;
+  --cs-button-white-fill-disabled: rgba(255, 255, 255, 0.1);
+  --cs-button-gray-fill-default: rgba(255, 255, 255, 0.05);
+  --cs-button-gray-fill-hover: rgba(255, 255, 255, 0.2);
+  --cs-button-gray-fill-active: rgba(255, 255, 255, 0.5);
+  --cs-button-gray-fill-disabled: rgba(255, 255, 255, 0.05);
+  --cs-button-gray-text-disabled: rgba(255, 255, 255, 0.25);
+  --cs-button-subtle-fixed-fill-default: rgba(255, 255, 255, 0.05);
+  --cs-button-subtle-fixed-fill-hover: rgba(255, 255, 255, 0.3);
+  --cs-button-subtle-fixed-ghost-fill-hover: rgba(255, 255, 255, 0.05);
+  --cs-button-subtle-fixed-fill-active: rgba(255, 255, 255, 0.5);
+  --cs-button-subtle-fixed-ghost-fill-active: rgba(255, 255, 255, 0.3);
+  --cs-button-subtle-fixed-fill-disabled: rgba(255, 255, 255, 0.05);
+  --cs-field-oncolor-disabled: rgba(255, 255, 255, 0.2);
+  --cs-button-tile-hazy-accent-fill-hover: rgba(255, 255, 255, 0.7);
+  --cs-button-tile-hazy-accent-fill-default: rgba(255, 255, 255, 0.85);
+  --cs-button-tile-hazy-primary-fill-hover: rgba(255, 255, 255, 0.4);
+  --cs-button-tile-hazy-primary-fill-default: rgba(255, 255, 255, 0.1);
+  --cs-button-tile-hazy-secondary-fill-hover: rgba(255, 255, 255, 0.2);
+  --cs-button-tile-hazy-primary-fill-active: rgba(255, 255, 255, 0.85);
+  --cs-button-tile-hazy-secondary-fill-active: rgba(255, 255, 255, 0.6);
+  --cs-control-oncolor-fill-default: rgba(255, 255, 255, 0.2);
+  --cs-control-oncolor-stroke: rgba(255, 255, 255, 0.8);
+  --cs-control-oncolor-fill-disabled: rgba(255, 255, 255, 0.1);
+  --cs-control-oncolor-fill-hover: rgba(255, 255, 255, 0.4);
+  --cs-alerts-elevation-ambient: rgba(0, 0, 0, 0.03);
+  --cs-alerts-elevation-key: rgba(0, 0, 0, 0.08);
+  --cs-media-glass-light-transparent: rgba(255, 255, 255, 0);
+  --cs-icon-primary: #ffffff;
+  --cs-media-glass-light-opaque: #ffffff;
+  --cs-control-oncolor-toggle-disabled: rgba(255, 255, 255, 0.12);
+  --cs-media-glass-dark-transparent: rgba(0, 0, 0, 0);
+  --cs-media-glass-dark-opaque: #000000;
+  --cs-media-scrim-opaque: #000000;
+  --cs-media-scrim-transparent: rgba(0, 0, 0, 0);
+  --cs-media-scrim-subtle: rgba(0, 0, 0, 0.2);
+  --cs-border-section-default: #ffffff;
+  --cs-media-background-base: #000000;
+}
+
+/* Base Document Defaults */
+html, body {
+  font-family: var(--cs-font-sans);
+  background-color: var(--cs-background-base);
+  color: var(--cs-label-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Cornerstone Typography Scale */
+.cs-type-display-1 {
+  font-family: var(--cs-font-sans);
+  font-size: 96px;
+  line-height: 106px;
+  letter-spacing: -3.6px;
+  font-weight: 700;
+}
+
+.cs-type-display-2 {
+  font-family: var(--cs-font-sans);
+  font-size: 80px;
+  line-height: 94px;
+  letter-spacing: -2.5px;
+  font-weight: 700;
+}
+
+.cs-type-display-3 {
+  font-family: var(--cs-font-sans);
+  font-size: 56px;
+  line-height: 66px;
+  letter-spacing: -2px;
+  font-weight: 700;
+}
+
+.cs-type-h1 {
+  font-family: var(--cs-font-sans);
+  font-size: 48px;
+  line-height: 58px;
+  letter-spacing: -1.5px;
+  font-weight: 700;
+}
+
+.cs-type-h2 {
+  font-family: var(--cs-font-sans);
+  font-size: 36px;
+  line-height: 43px;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+
+.cs-type-h3 {
+  font-family: var(--cs-font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.8px;
+  font-weight: 700;
+}
+
+.cs-type-title-1 {
+  font-family: var(--cs-font-sans);
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.6px;
+  font-weight: 600;
+}
+
+.cs-type-title-2 {
+  font-family: var(--cs-font-sans);
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: -0.5px;
+  font-weight: 600;
+}
+
+.cs-type-title-3 {
+  font-family: var(--cs-font-sans);
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: -0.4px;
+  font-weight: 600;
+}
+
+.cs-type-body-l {
+  font-family: var(--cs-font-sans);
+  font-size: 18px;
+  line-height: 23px;
+  letter-spacing: -0.4px;
+  font-weight: 400;
+}
+
+.cs-type-body-m {
+  font-family: var(--cs-font-sans);
+  font-size: 16px;
+  line-height: 21px;
+  letter-spacing: -0.3px;
+  font-weight: 400;
+}
+
+.cs-type-body-s {
+  font-family: var(--cs-font-sans);
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.1px;
+  font-weight: 400;
+}
+
+.cs-type-caption {
+  font-family: var(--cs-font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.cs-type-subheadline {
+  font-family: var(--cs-font-sans);
+  font-size: 11px;
+  line-height: 15px;
+  letter-spacing: 0.1px;
+  font-weight: 500;
+}
+
+.cs-type-note {
+  font-family: var(--cs-font-sans);
+  font-size: 10px;
+  line-height: 13px;
+  letter-spacing: 0.1px;
+  font-weight: 500;
+}
+
+/* Cornerstone Focus Ring Helper */
+.cs-focusable:focus-visible {
+  outline: none;
+  box-shadow: var(--cs-focus-ring);
+}

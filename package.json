@@ -1,0 +1,49 @@
+{
+  "name": "@cornerstone/design-system",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://shizzleone.github.io/CornerStone/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shizzleone/CornerStone.git"
+  },
+  "description": "Cornerstone AI-ready Design System extracted from Figma — tokens, 42 components, 21 patterns, 16 misc primitives, and interactive documentation.",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./src/tokens/tokens.css",
+    "./tokens": "./src/tokens/index.ts",
+    "./components": "./src/components/index.ts",
+    "./patterns": "./src/patterns/index.ts",
+    "./misc": "./src/misc/index.tsx",
+    "./ai/tokens.json": "./ai/tokens.json",
+    "./ai/components.json": "./ai/components.json"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fluentui/react-icons": "^2.0.347",
+    "@number-flow/react": "^0.6.2",
+    "lucide-react": "^0.511.0",
+    "motion": "^15.0.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

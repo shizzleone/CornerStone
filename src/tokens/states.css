@@ -1,0 +1,895 @@
+/* ============================================================================
+ * CORNERSTONE DESIGN SYSTEM — INTERACTIVE & FORCED COMPONENT STATES
+ * Maps exact Figma state tokens (Default, Hover, Active, Focus, Disabled,
+ * Loading, Error, Read-only) for live interaction AND documentation matrices.
+ * ============================================================================ */
+
+/* Accent Fill Button */
+.cs-btn[data-variant="accent"][data-appearance="fill"] {
+  background-color: var(--cs-button-accent-fill-default);
+  color: var(--cs-label-white);
+  border-color: transparent;
+}
+.cs-btn[data-variant="accent"][data-appearance="fill"]:hover:not(:disabled),
+.cs-btn[data-variant="accent"][data-appearance="fill"][data-state="hover"] {
+  background-color: var(--cs-button-accent-fill-hover);
+}
+.cs-btn[data-variant="accent"][data-appearance="fill"]:active:not(:disabled),
+.cs-btn[data-variant="accent"][data-appearance="fill"][data-state="active"] {
+  background-color: var(--cs-button-accent-fill-active);
+  transform: scale(0.98);
+}
+
+/* Accent Light Button */
+.cs-btn[data-variant="accent"][data-appearance="light"] {
+  background-color: var(--cs-button-accent-light-default);
+  color: var(--cs-label-accent);
+  border-color: transparent;
+}
+.cs-btn[data-variant="accent"][data-appearance="light"]:hover:not(:disabled),
+.cs-btn[data-variant="accent"][data-appearance="light"][data-state="hover"] {
+  background-color: var(--cs-button-accent-light-hover);
+}
+.cs-btn[data-variant="accent"][data-appearance="light"]:active:not(:disabled),
+.cs-btn[data-variant="accent"][data-appearance="light"][data-state="active"] {
+  background-color: var(--cs-button-accent-light-active);
+  color: var(--cs-label-white);
+}
+
+/* Primary Fill Button */
+.cs-btn[data-variant="primary"][data-appearance="fill"] {
+  background-color: var(--cs-button-primary-fill-default);
+  color: var(--cs-label-inverse);
+  border-color: transparent;
+}
+.cs-btn[data-variant="primary"][data-appearance="fill"]:hover:not(:disabled),
+.cs-btn[data-variant="primary"][data-appearance="fill"][data-state="hover"] {
+  background-color: var(--cs-button-primary-fill-hover);
+}
+.cs-btn[data-variant="primary"][data-appearance="fill"]:active:not(:disabled),
+.cs-btn[data-variant="primary"][data-appearance="fill"][data-state="active"] {
+  background-color: var(--cs-button-primary-fill-active);
+  transform: scale(0.98);
+}
+
+/* Secondary Outline Button */
+.cs-btn[data-variant="secondary"][data-appearance="outline"] {
+  background-color: var(--cs-background-base);
+  color: var(--cs-label-primary);
+  border-color: var(--cs-border-1);
+}
+.cs-btn[data-variant="secondary"][data-appearance="outline"]:hover:not(:disabled),
+.cs-btn[data-variant="secondary"][data-appearance="outline"][data-state="hover"] {
+  background-color: var(--cs-layer-primary-1-default);
+  border-color: var(--cs-border-2);
+}
+.cs-btn[data-variant="secondary"][data-appearance="outline"]:active:not(:disabled),
+.cs-btn[data-variant="secondary"][data-appearance="outline"][data-state="active"] {
+  background-color: var(--cs-layer-primary-2-default);
+}
+
+/* Destructive Fill Button */
+.cs-btn[data-variant="destructive"][data-appearance="fill"] {
+  background-color: var(--cs-button-destructive-fill-default);
+  color: var(--cs-label-white);
+  border-color: transparent;
+}
+.cs-btn[data-variant="destructive"][data-appearance="fill"]:hover:not(:disabled),
+.cs-btn[data-variant="destructive"][data-appearance="fill"][data-state="hover"] {
+  background-color: var(--cs-button-destructive-fill-hover);
+}
+.cs-btn[data-variant="destructive"][data-appearance="fill"]:active:not(:disabled),
+.cs-btn[data-variant="destructive"][data-appearance="fill"][data-state="active"] {
+  background-color: var(--cs-button-destructive-fill-active);
+}
+
+/* Forced Focus & Disabled States */
+.cs-btn[data-state="focus"],
+.cs-field[data-state="focus"],
+.cs-control[data-state="focus"] {
+  box-shadow: var(--cs-focus-ring);
+}
+.cs-btn:disabled,
+.cs-btn[data-state="disabled"] {
+  background-color: var(--cs-button-accent-disabled) !important;
+  color: var(--cs-label-disabled) !important;
+  border-color: var(--cs-border-disabled) !important;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+/* Field States (Default, Hover, Active/Focus, Error, Disabled, Read-only) */
+.cs-field {
+  background-color: var(--cs-background-base);
+  border-color: var(--cs-border-1);
+  transition: border-color var(--cs-transition-fast), background-color var(--cs-transition-fast), box-shadow var(--cs-transition-fast);
+}
+.cs-field:hover:not([data-state="disabled"]):not([data-state="read-only"]),
+.cs-field[data-state="hover"] {
+  border-color: var(--cs-border-3);
+  background-color: var(--cs-field-3-hover);
+}
+.cs-field:focus-within,
+.cs-field[data-state="active"] {
+  border-color: var(--cs-border-accent);
+  box-shadow: 0 0 0 3px var(--cs-layer-accent-1-default);
+}
+.cs-field[data-state="error"] {
+  border-color: var(--cs-border-error);
+  box-shadow: 0 0 0 3px var(--cs-utility-red-background);
+}
+.cs-field[data-state="disabled"] {
+  background-color: var(--cs-background-1);
+  border-color: var(--cs-border-disabled);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.cs-field[data-state="read-only"] {
+  background-color: var(--cs-background-1);
+  border-color: var(--cs-border-1);
+}
+
+/* Native Select Arrow Reset */
+.cs-select {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  background-image: none !important;
+}
+
+/* Card Interactive & Forced States */
+.cs-card {
+  background-color: var(--cs-background-base);
+  border-color: var(--cs-border-1);
+  transition: border-color var(--cs-transition-fast), box-shadow var(--cs-transition-fast), transform var(--cs-transition-fast), background-color var(--cs-transition-fast);
+}
+.cs-card[data-interactive="true"]:hover,
+.cs-card[data-state="hover"] {
+  border-color: var(--cs-border-2);
+  box-shadow: var(--cs-shadow-md);
+  transform: translateY(-2px);
+}
+.cs-card[data-interactive="true"]:active,
+.cs-card[data-state="active"] {
+  border-color: var(--cs-border-3);
+  box-shadow: var(--cs-shadow-xs);
+  transform: translateY(0px) scale(0.995);
+}
+.cs-card[data-state="focus"] {
+  border-color: var(--cs-border-accent);
+  box-shadow: var(--cs-focus-ring);
+}
+.cs-card[data-state="selected"] {
+  border-color: var(--cs-border-accent);
+  background-color: var(--cs-layer-accent-1-default);
+}
+.cs-card[data-state="disabled"] {
+  background-color: var(--cs-background-1);
+  border-color: var(--cs-border-disabled);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* ============================================================================
+ * CORNERSTONE MOTION & MICRO-INTERACTIONS (Apple / Linear-grade Fluid Spring)
+ * ============================================================================ */
+:root {
+  --cs-ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --cs-ease-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+
+@keyframes cs-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cs-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cs-modal-spring {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cs-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cs-check-pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  70% { transform: scale(1.14); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.cs-animate-fade {
+  animation: cs-fade-in 260ms var(--cs-ease-fluid) forwards;
+}
+
+.cs-animate-page {
+  animation: cs-page-enter 300ms var(--cs-ease-fluid) forwards;
+}
+
+.cs-animate-modal {
+  animation: cs-modal-spring 340ms var(--cs-ease-fluid) forwards;
+}
+
+.cs-animate-pop {
+  animation: cs-pop-in 220ms var(--cs-ease-fluid) forwards;
+}
+
+.cs-check-pop {
+  animation: cs-check-pop 240ms var(--cs-ease-spring) forwards;
+}
+
+/* Smooth sliding filmstrip carousel */
+.cs-carousel-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 540ms var(--cs-ease-fluid);
+  will-change: transform;
+}
+
+.cs-carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.cs-carousel-slide img {
+  transition: transform 640ms var(--cs-ease-fluid);
+}
+
+/* Spring Switch Knob */
+.cs-switch-knob {
+  transition: transform 280ms var(--cs-ease-spring);
+}
+
+/* Gliding pill & underline indicators */
+.cs-glide-indicator {
+  transition: transform 320ms var(--cs-ease-fluid), width 320ms var(--cs-ease-fluid), opacity 200ms ease;
+  will-change: transform, width;
+}
+
+.cs-accordion-grid {
+  display: grid;
+  transition: grid-template-rows 300ms var(--cs-ease-fluid), opacity 260ms ease;
+}
+.cs-accordion-grid[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.cs-accordion-grid[data-open="false"] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.cs-accordion-inner {
+  overflow: hidden;
+}
+
+/* ============================================================================
+   Adaptive Liquid Glass Surface System (Light & Dark Modes + WCAG AA/AAA)
+   Inspired by DesignCode UI & Apple HIG:
+   - Light Mode: Luminous frosted snow glass + dark ink (>= 10:1 AAA) + soft ambient Shadow-Blur
+   - Dark Mode:  Deep obsidian glass + top-down InnerShadow-Blur glow + crisp white ink (>= 12:1 AAA)
+============================================================================ */
+:root,
+[data-theme="light"],
+[data-glass-mode="light"] {
+  --cs-glass-fg: #0f172a;
+  --cs-glass-fg-muted: rgba(15, 23, 42, 0.72);
+  --cs-glass-thin-bg: rgba(255, 255, 255, 0.48);
+  --cs-glass-regular-bg: rgba(255, 255, 255, 0.64);
+  --cs-glass-thick-bg: rgba(255, 255, 255, 0.80);
+  --cs-glass-thin-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.24) 100%);
+  --cs-glass-regular-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.34) 100%);
+  --cs-glass-thick-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.50) 100%);
+  --cs-glass-border: rgba(255, 255, 255, 0.78);
+  --cs-glass-outer-hairline: rgba(15, 23, 42, 0.08);
+  --cs-glass-rim-top: rgba(255, 255, 255, 0.95);
+  --cs-glass-inner-glow: inset 0 22px 48px rgba(255, 255, 255, 0.32);
+  --cs-glass-shadow:
+    0 20px 40px -10px rgba(15, 23, 42, 0.12),
+    0 8px 18px -4px rgba(15, 23, 42, 0.07),
+    0 1px 2px rgba(15, 23, 42, 0.06),
+    0 0 0 1px var(--cs-glass-outer-hairline);
+  --cs-glass-divider: rgba(15, 23, 42, 0.10);
+  --cs-glass-pill-active: rgba(255, 255, 255, 0.88);
+  --cs-glass-pill-shadow: 0 2px 8px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --cs-glass-text-shadow: none;
+
+  --cs-glass-btn-bg: rgba(255, 255, 255, 0.74);
+  --cs-glass-btn-hover-bg: rgba(255, 255, 255, 0.92);
+  --cs-glass-btn-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.52) 100%);
+  --cs-glass-btn-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0.74) 100%);
+  --cs-glass-btn-active: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.82) 100%);
+  --cs-glass-btn-border: rgba(255, 255, 255, 0.88);
+  --cs-glass-btn-shadow:
+    0 6px 16px -4px rgba(15, 23, 42, 0.12),
+    0 2px 4px rgba(15, 23, 42, 0.06),
+    0 0 0 1px rgba(15, 23, 42, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+
+  --cs-glass-badge-bg: rgba(255, 255, 255, 0.72);
+  --cs-glass-badge-border: rgba(255, 255, 255, 0.85);
+  --cs-glass-badge-shadow: 0 4px 12px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(15, 23, 42, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --cs-glass-focus-inner: #ffffff;
+  --cs-glass-focus-outer: #004cff;
+  --cs-glass-reduced-bg: #ffffff;
+  --cs-glass-reduced-border: rgba(15, 23, 42, 0.18);
+  --cs-glass-hc-bg: rgba(255, 255, 255, 0.96);
+  --cs-glass-hc-border: rgba(15, 23, 42, 0.72);
+
+  /* Global Glass Mode Ambient Canvas Backdrop (Light Mode — DesignCode Pastel Mesh) */
+  --cs-glass-canvas-bg:
+    radial-gradient(circle at 12% 14%, rgba(96, 165, 250, 0.34) 0%, transparent 42%),
+    radial-gradient(circle at 86% 18%, rgba(167, 139, 250, 0.30) 0%, transparent 44%),
+    radial-gradient(circle at 72% 82%, rgba(251, 191, 36, 0.18) 0%, transparent 46%),
+    radial-gradient(circle at 22% 84%, rgba(244, 114, 182, 0.22) 0%, transparent 45%),
+    #eef2ff;
+  --cs-glass-chrome-bg: rgba(255, 255, 255, 0.62);
+
+  /* Tokenized Fancy Buttons — Glow, Shiny, Gradient (Light Mode) */
+  --cs-btn-glow-bg: linear-gradient(180deg, #2563eb 0%, #004cff 100%);
+  --cs-btn-glow-fg: #ffffff;
+  --cs-btn-glow-border: rgba(255, 255, 255, 0.45);
+  --cs-btn-glow-shadow:
+    0 0 0 1px rgba(0, 76, 255, 0.35),
+    0 8px 24px -4px rgba(0, 76, 255, 0.45),
+    0 0 20px rgba(56, 189, 248, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  --cs-btn-glow-hover-shadow:
+    0 0 0 1px rgba(0, 76, 255, 0.45),
+    0 12px 30px -4px rgba(0, 76, 255, 0.58),
+    0 0 28px rgba(56, 189, 248, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+
+  --cs-btn-shiny-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(241, 245, 249, 0.92) 52%, rgba(226, 232, 240, 0.94) 100%);
+  --cs-btn-shiny-fg: #0f172a;
+  --cs-btn-shiny-border: rgba(255, 255, 255, 0.95);
+  --cs-btn-shiny-shadow:
+    0 6px 18px -4px rgba(15, 23, 42, 0.14),
+    0 2px 4px rgba(15, 23, 42, 0.08),
+    0 0 0 1px rgba(15, 23, 42, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.06);
+  --cs-btn-shiny-sheen: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.95) 50%, transparent 75%);
+
+  --cs-btn-gradient-bg: linear-gradient(135deg, #004cff 0%, #6366f1 52%, #a855f7 100%);
+  --cs-btn-gradient-fg: #ffffff;
+  --cs-btn-gradient-border: rgba(255, 255, 255, 0.30);
+  --cs-btn-gradient-shadow:
+    0 10px 24px -6px rgba(99, 102, 241, 0.48),
+    0 2px 6px rgba(0, 76, 255, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  --cs-btn-gradient-hover-shadow:
+    0 14px 30px -6px rgba(99, 102, 241, 0.62),
+    0 4px 10px rgba(168, 85, 247, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.62);
+}
+
+[data-theme="dark"],
+[data-glass-mode="dark"] {
+  --cs-glass-fg: #ffffff;
+  --cs-glass-fg-muted: rgba(255, 255, 255, 0.72);
+  --cs-glass-thin-bg: rgba(22, 24, 32, 0.56);
+  --cs-glass-regular-bg: rgba(22, 24, 32, 0.68);
+  --cs-glass-thick-bg: rgba(22, 24, 32, 0.80);
+  --cs-glass-thin-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.02) 100%);
+  --cs-glass-regular-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 100%);
+  --cs-glass-thick-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+  --cs-glass-border: rgba(255, 255, 255, 0.16);
+  --cs-glass-outer-hairline: rgba(0, 0, 0, 0.45);
+  --cs-glass-rim-top: rgba(255, 255, 255, 0.28);
+  --cs-glass-inner-glow: inset 0 28px 64px rgba(255, 255, 255, 0.08);
+  --cs-glass-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.52),
+    0 8px 20px -4px rgba(0, 0, 0, 0.34),
+    0 1px 2px rgba(0, 0, 0, 0.40),
+    0 0 0 1px var(--cs-glass-outer-hairline);
+  --cs-glass-divider: rgba(255, 255, 255, 0.12);
+  --cs-glass-pill-active: rgba(255, 255, 255, 0.18);
+  --cs-glass-pill-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30), 0 4px 12px rgba(0, 0, 0, 0.28);
+  --cs-glass-text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+
+  --cs-glass-btn-bg: rgba(255, 255, 255, 0.11);
+  --cs-glass-btn-hover-bg: rgba(255, 255, 255, 0.18);
+  --cs-glass-btn-grad: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+  --cs-glass-btn-hover: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.08) 100%);
+  --cs-glass-btn-active: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.14) 100%);
+  --cs-glass-btn-border: rgba(255, 255, 255, 0.22);
+  --cs-glass-btn-shadow:
+    0 10px 26px -6px rgba(0, 0, 0, 0.42),
+    0 2px 6px rgba(0, 0, 0, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.30);
+
+  --cs-glass-badge-bg: rgba(255, 255, 255, 0.12);
+  --cs-glass-badge-border: rgba(255, 255, 255, 0.22);
+  --cs-glass-badge-shadow: 0 4px 12px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --cs-glass-focus-inner: #0f172a;
+  --cs-glass-focus-outer: #ffffff;
+  --cs-glass-reduced-bg: #161820;
+  --cs-glass-reduced-border: rgba(255, 255, 255, 0.28);
+  --cs-glass-hc-bg: rgba(10, 12, 18, 0.94);
+  --cs-glass-hc-border: rgba(255, 255, 255, 0.85);
+
+  /* Global Glass Mode Ambient Canvas Backdrop (Dark Mode — DesignCode Deep Space Aurora) */
+  --cs-glass-canvas-bg:
+    radial-gradient(circle at 14% 16%, rgba(56, 189, 248, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 84% 20%, rgba(139, 92, 246, 0.22) 0%, transparent 46%),
+    radial-gradient(circle at 75% 84%, rgba(37, 99, 235, 0.18) 0%, transparent 48%),
+    radial-gradient(circle at 18% 82%, rgba(236, 72, 153, 0.12) 0%, transparent 44%),
+    #060715;
+  --cs-glass-chrome-bg: rgba(16, 18, 28, 0.68);
+
+  /* Tokenized Fancy Buttons — Glow, Shiny, Gradient (Dark Mode) */
+  --cs-btn-glow-bg: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%);
+  --cs-btn-glow-fg: #ffffff;
+  --cs-btn-glow-border: rgba(147, 197, 253, 0.55);
+  --cs-btn-glow-shadow:
+    0 0 0 1px rgba(96, 165, 250, 0.45),
+    0 10px 28px -4px rgba(37, 99, 235, 0.62),
+    0 0 24px rgba(56, 189, 248, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  --cs-btn-glow-hover-shadow:
+    0 0 0 1px rgba(147, 197, 253, 0.72),
+    0 14px 36px -4px rgba(37, 99, 235, 0.78),
+    0 0 34px rgba(56, 189, 248, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+
+  --cs-btn-shiny-bg: linear-gradient(180deg, rgba(63, 68, 84, 0.88) 0%, rgba(28, 31, 42, 0.94) 55%, rgba(18, 20, 28, 0.98) 100%);
+  --cs-btn-shiny-fg: #ffffff;
+  --cs-btn-shiny-border: rgba(255, 255, 255, 0.28);
+  --cs-btn-shiny-shadow:
+    0 10px 24px -6px rgba(0, 0, 0, 0.65),
+    0 2px 6px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+  --cs-btn-shiny-sheen: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.35) 50%, transparent 75%);
+
+  --cs-btn-gradient-bg: linear-gradient(135deg, #2563eb 0%, #7c3aed 52%, #ec4899 100%);
+  --cs-btn-gradient-fg: #ffffff;
+  --cs-btn-gradient-border: rgba(255, 255, 255, 0.26);
+  --cs-btn-gradient-shadow:
+    0 10px 28px -6px rgba(124, 58, 237, 0.58),
+    0 2px 8px rgba(37, 99, 235, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  --cs-btn-gradient-hover-shadow:
+    0 14px 36px -6px rgba(124, 58, 237, 0.72),
+    0 4px 12px rgba(236, 72, 153, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.cs-glass-thin,
+.cs-glass-regular,
+.cs-glass-thick {
+  position: relative;
+  color: var(--cs-glass-fg) !important;
+  border-color: var(--cs-glass-border) !important;
+  box-shadow:
+    var(--cs-glass-shadow),
+    var(--cs-glass-inner-glow),
+    inset 0 1px 0 var(--cs-glass-rim-top) !important;
+  text-shadow: var(--cs-glass-text-shadow);
+}
+
+.cs-glass-thin {
+  background-color: var(--cs-glass-thin-bg) !important;
+  background-image: var(--cs-glass-thin-grad) !important;
+  backdrop-filter: blur(16px) saturate(185%);
+  -webkit-backdrop-filter: blur(16px) saturate(185%);
+}
+
+.cs-glass-regular {
+  background-color: var(--cs-glass-regular-bg) !important;
+  background-image: var(--cs-glass-regular-grad) !important;
+  backdrop-filter: blur(24px) saturate(195%);
+  -webkit-backdrop-filter: blur(24px) saturate(195%);
+}
+
+.cs-glass-thick {
+  background-color: var(--cs-glass-thick-bg) !important;
+  background-image: var(--cs-glass-thick-grad) !important;
+  backdrop-filter: blur(40px) saturate(210%);
+  -webkit-backdrop-filter: blur(40px) saturate(210%);
+}
+
+.cs-glass-thin *,
+.cs-glass-regular *,
+.cs-glass-thick * {
+  border-color: var(--cs-glass-divider);
+}
+
+.cs-glass-btn {
+  background-color: var(--cs-glass-btn-bg);
+  background-image: var(--cs-glass-btn-grad);
+  border-color: var(--cs-glass-btn-border);
+  color: var(--cs-glass-fg);
+  backdrop-filter: blur(20px) saturate(190%);
+  -webkit-backdrop-filter: blur(20px) saturate(190%);
+  box-shadow: var(--cs-glass-btn-shadow);
+  text-shadow: var(--cs-glass-text-shadow);
+  transition: transform 160ms var(--cs-ease-spring), box-shadow 200ms ease, background-color 180ms ease;
+}
+
+.cs-glass-btn:hover:not(:disabled) {
+  background-color: var(--cs-glass-btn-hover-bg);
+  background-image: var(--cs-glass-btn-hover);
+  transform: translateY(-1px);
+}
+
+.cs-glass-btn:active:not(:disabled) {
+  background-image: var(--cs-glass-btn-active);
+  transform: scale(0.97);
+}
+
+/* High-contrast dual-ring keyboard focus indicator over any light or dark backdrop */
+.cs-glass-btn:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px var(--cs-glass-focus-inner),
+    0 0 0 4px var(--cs-glass-focus-outer),
+    var(--cs-glass-btn-shadow);
+}
+
+.cs-glass-badge {
+  background-color: var(--cs-glass-badge-bg);
+  background-image: var(--cs-glass-thin-grad);
+  color: var(--cs-glass-fg);
+  border-color: var(--cs-glass-badge-border);
+  backdrop-filter: blur(18px) saturate(190%);
+  -webkit-backdrop-filter: blur(18px) saturate(190%);
+  box-shadow: var(--cs-glass-badge-shadow);
+  text-shadow: var(--cs-glass-text-shadow);
+}
+
+/* ============================================================================
+   Tokenized Fancy Buttons (DesignCode UI — Glow, Shiny, Gradient)
+============================================================================ */
+.cs-btn-glow {
+  position: relative;
+  background-image: var(--cs-btn-glow-bg);
+  color: var(--cs-btn-glow-fg);
+  border-color: var(--cs-btn-glow-border);
+  box-shadow: var(--cs-btn-glow-shadow);
+  transition: transform 160ms var(--cs-ease-spring), box-shadow 220ms ease, filter 180ms ease;
+}
+
+.cs-btn-glow:hover:not(:disabled) {
+  box-shadow: var(--cs-btn-glow-hover-shadow);
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.cs-btn-glow:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.cs-btn-shiny {
+  position: relative;
+  overflow: hidden;
+  background-image: var(--cs-btn-shiny-bg);
+  color: var(--cs-btn-shiny-fg);
+  border-color: var(--cs-btn-shiny-border);
+  box-shadow: var(--cs-btn-shiny-shadow);
+  transition: transform 160ms var(--cs-ease-spring), box-shadow 200ms ease;
+}
+
+.cs-btn-shiny::after {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -130%;
+  width: 90%;
+  background: var(--cs-btn-shiny-sheen);
+  transform: skewX(-18deg);
+  pointer-events: none;
+  transition: left 620ms var(--cs-ease-decelerate);
+}
+
+.cs-btn-shiny:hover:not(:disabled)::after {
+  left: 145%;
+}
+
+.cs-btn-shiny:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.cs-btn-shiny:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.cs-btn-gradient {
+  position: relative;
+  background-image: var(--cs-btn-gradient-bg);
+  color: var(--cs-btn-gradient-fg);
+  border-color: var(--cs-btn-gradient-border);
+  box-shadow: var(--cs-btn-gradient-shadow);
+  transition: transform 160ms var(--cs-ease-spring), box-shadow 220ms ease, filter 180ms ease;
+}
+
+.cs-btn-gradient:hover:not(:disabled) {
+  box-shadow: var(--cs-btn-gradient-hover-shadow);
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+.cs-btn-gradient:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* ============================================================================
+   Global Glass Surface Mode ([data-surface="glass"])
+   Transforms cards, chrome, popovers, inputs, menus & controls seamlessly
+   in BOTH Light Mode (Frosted Snow) and Dark Mode (Obsidian Inner-Glow)
+============================================================================ */
+[data-surface="glass"] body,
+[data-surface="glass"] .cs-app-shell {
+  background: var(--cs-glass-canvas-bg) !important;
+  background-attachment: fixed !important;
+}
+
+[data-surface="glass"] .cs-shell-sidebar,
+[data-surface="glass"] .cs-shell-header {
+  background-color: var(--cs-glass-chrome-bg) !important;
+  backdrop-filter: blur(28px) saturate(200%);
+  -webkit-backdrop-filter: blur(28px) saturate(200%);
+  border-color: var(--cs-glass-border) !important;
+}
+
+[data-surface="glass"] .cs-card:not(.cs-glass-thin):not(.cs-glass-regular):not(.cs-glass-thick) {
+  background-color: var(--cs-glass-regular-bg) !important;
+  background-image: var(--cs-glass-regular-grad) !important;
+  border-color: var(--cs-glass-border) !important;
+  backdrop-filter: blur(24px) saturate(195%);
+  -webkit-backdrop-filter: blur(24px) saturate(195%);
+  box-shadow:
+    var(--cs-glass-shadow),
+    var(--cs-glass-inner-glow),
+    inset 0 1px 0 var(--cs-glass-rim-top) !important;
+}
+
+[data-surface="glass"] .cs-glass-adapt {
+  background-color: var(--cs-glass-regular-bg) !important;
+  background-image: var(--cs-glass-regular-grad) !important;
+  border-color: var(--cs-glass-border) !important;
+  backdrop-filter: blur(22px) saturate(195%);
+  -webkit-backdrop-filter: blur(22px) saturate(195%);
+  box-shadow:
+    var(--cs-glass-shadow),
+    var(--cs-glass-inner-glow),
+    inset 0 1px 0 var(--cs-glass-rim-top) !important;
+}
+
+[data-surface="glass"] .cs-btn-secondary {
+  background-color: var(--cs-glass-btn-bg) !important;
+  background-image: var(--cs-glass-btn-grad) !important;
+  border-color: var(--cs-glass-btn-border) !important;
+  color: var(--cs-glass-fg) !important;
+  backdrop-filter: blur(18px) saturate(190%);
+  -webkit-backdrop-filter: blur(18px) saturate(190%);
+  box-shadow: var(--cs-glass-btn-shadow) !important;
+}
+
+[data-surface="glass"] .cs-btn-secondary:hover:not(:disabled) {
+  background-color: var(--cs-glass-btn-hover-bg) !important;
+  background-image: var(--cs-glass-btn-hover) !important;
+}
+
+/* OS Accessibility: Respect macOS / iOS "Reduce Transparency" */
+@media (prefers-reduced-transparency: reduce) {
+  .cs-glass-thin,
+  .cs-glass-regular,
+  .cs-glass-thick,
+  .cs-glass-btn,
+  .cs-glass-badge,
+  [data-surface="glass"] .cs-card,
+  [data-surface="glass"] .cs-glass-adapt,
+  [data-surface="glass"] .cs-shell-sidebar,
+  [data-surface="glass"] .cs-shell-header,
+  [data-surface="glass"] .cs-btn-secondary {
+    background-color: var(--cs-glass-reduced-bg) !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-color: var(--cs-glass-reduced-border) !important;
+  }
+}
+
+/* OS Accessibility: Respect "Increase Contrast" (WCAG AAA >= 10:1) */
+@media (prefers-contrast: more) {
+  .cs-glass-thin,
+  .cs-glass-regular,
+  .cs-glass-thick,
+  .cs-glass-btn,
+  .cs-glass-badge,
+  [data-surface="glass"] .cs-card,
+  [data-surface="glass"] .cs-glass-adapt,
+  [data-surface="glass"] .cs-btn-secondary {
+    background-color: var(--cs-glass-hc-bg) !important;
+    border-color: var(--cs-glass-hc-border) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================================================
+   Global Brand Accent Presets ([data-accent="..."])
+   Overrides all semantic --cs-*-accent-* tokens across Light & Dark modes
+============================================================================ */
+[data-accent="indigo"] { --cs-accent-r: 88; --cs-accent-g: 86; --cs-accent-b: 214; --cs-accent-hex: #5856d6; --cs-accent-hover: #4f46e5; --cs-accent-active: #4338ca; --cs-accent-dark-label: #818cf8; }
+[data-accent="purple"] { --cs-accent-r: 147; --cs-accent-g: 51; --cs-accent-b: 234; --cs-accent-hex: #9333ea; --cs-accent-hover: #7e22ce; --cs-accent-active: #6b21a8; --cs-accent-dark-label: #c084fc; }
+[data-accent="emerald"] { --cs-accent-r: 22; --cs-accent-g: 163; --cs-accent-b: 74; --cs-accent-hex: #16a34a; --cs-accent-hover: #15803d; --cs-accent-active: #166534; --cs-accent-dark-label: #4ade80; }
+[data-accent="teal"] { --cs-accent-r: 8; --cs-accent-g: 145; --cs-accent-b: 178; --cs-accent-hex: #0891b2; --cs-accent-hover: #0e7490; --cs-accent-active: #155e75; --cs-accent-dark-label: #22d3ee; }
+[data-accent="rose"] { --cs-accent-r: 225; --cs-accent-g: 29; --cs-accent-b: 72; --cs-accent-hex: #e11d48; --cs-accent-hover: #be123c; --cs-accent-active: #9f1239; --cs-accent-dark-label: #fb7185; }
+[data-accent="orange"] { --cs-accent-r: 234; --cs-accent-g: 88; --cs-accent-b: 12; --cs-accent-hex: #ea580c; --cs-accent-hover: #c2410c; --cs-accent-active: #9a3412; --cs-accent-dark-label: #fb923c; }
+
+[data-accent] {
+  --cs-background-accent: var(--cs-accent-hex);
+  --cs-label-accent: var(--cs-accent-hex);
+  --cs-border-accent: var(--cs-accent-hex);
+  --cs-toggle-base-active-accent: var(--cs-accent-hex);
+  --cs-button-accent-fill-default: var(--cs-accent-hex);
+  --cs-button-accent-fill-hover: var(--cs-accent-hover);
+  --cs-button-accent-fill-active: var(--cs-accent-active);
+  --cs-button-accent-label-hover: var(--cs-accent-hover);
+  --cs-layer-accent-1-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.08);
+  --cs-layer-accent-2-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.20);
+  --cs-layer-accent-3-default: var(--cs-accent-hex);
+  --cs-layer-accent-1-hover: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.14);
+  --cs-layer-accent-2-hover: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.36);
+  --cs-layer-accent-3-hover: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.85);
+  --cs-button-accent-light-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.10);
+  --cs-button-accent-light-hover: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.20);
+  --cs-button-accent-light-active: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.85);
+  --cs-glass-focus-outer: var(--cs-accent-hex);
+  --cs-btn-glow-bg: linear-gradient(180deg, var(--cs-accent-hex) 0%, var(--cs-accent-active) 100%);
+  --cs-btn-glow-shadow:
+    0 0 0 1px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.40),
+    0 8px 24px -4px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.48),
+    0 0 20px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.50);
+  --cs-btn-glow-hover-shadow:
+    0 0 0 1px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.55),
+    0 12px 30px -4px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.62),
+    0 0 28px rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.68);
+}
+
+[data-theme="dark"][data-accent] {
+  --cs-label-accent: var(--cs-accent-dark-label);
+  --cs-layer-accent-1-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.22);
+  --cs-layer-accent-2-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.48);
+  --cs-button-accent-light-default: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.22);
+  --cs-button-accent-light-hover: rgba(var(--cs-accent-r), var(--cs-accent-g), var(--cs-accent-b), 0.36);
+}
+
+/* ============================================================================
+   Editorial Landing & Directory Motion Utilities
+============================================================================ */
+@keyframes cs-aura-drift {
+  0%, 100% { transform: translate(-50%, 0px) scale(1); }
+  50% { transform: translate(-48%, 14px) scale(1.06); }
+}
+
+@keyframes cs-stagger-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cs-dash-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.cs-aura-drift {
+  animation: cs-aura-drift 11s ease-in-out infinite;
+}
+
+.cs-stagger-item {
+  animation: cs-stagger-in 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--cs-stagger, 0) * 32ms);
+}
+
+.cs-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 560ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--cs-reveal-delay, 0ms);
+}
+
+.cs-reveal[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cs-dash-flow {
+  animation: cs-dash-flow 2.4s linear infinite;
+}
+
+/* ============================================================================
+   Data Visualization Mount & Interactive Animations (Charts)
+============================================================================ */
+@keyframes cs-chart-draw {
+  from {
+    stroke-dashoffset: 1200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes cs-chart-bar-grow {
+  from {
+    transform: scaleY(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes cs-chart-bar-x-grow {
+  from {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.cs-chart-draw {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 0;
+  animation: cs-chart-draw 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cs-chart-bar-grow {
+  transform-origin: bottom;
+  animation: cs-chart-bar-grow 620ms cubic-bezier(0.34, 1.4, 0.64, 1) both;
+  animation-delay: calc(var(--cs-stagger, 0) * 55ms);
+}
+
+.cs-chart-bar-x-grow {
+  transform-origin: left;
+  animation: cs-chart-bar-x-grow 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--cs-stagger, 0) * 65ms);
+}

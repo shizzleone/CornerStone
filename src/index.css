@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@import "./tokens/tokens.css";
+@import "./tokens/states.css";
+@import "./panora/panora-tokens.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--cs-font-sans);
+}
+
+/* Global Density Modes (High / Medium / Low) */
+[data-density="high"] {
+  --cs-density-control-height-sm: 24px;
+  --cs-density-control-height-md: 28px;
+  --cs-density-control-height-lg: 36px;
+  --cs-density-padding-x: 8px;
+  --cs-density-padding-y: 4px;
+  --cs-density-gap: 4px;
+  --cs-density-card-padding: 12px;
+  --cs-density-font-size-body: 12px;
+}
+
+[data-density="low"] {
+  --cs-density-control-height-sm: 32px;
+  --cs-density-control-height-md: 44px;
+  --cs-density-control-height-lg: 52px;
+  --cs-density-padding-x: 16px;
+  --cs-density-padding-y: 12px;
+  --cs-density-gap: 12px;
+  --cs-density-card-padding: 24px;
+  --cs-density-font-size-body: 15px;
+}
+
+/* Apply live density scaling to docs previews & cards */
+[data-density="high"] .cs-density-preview {
+  font-size: 12.5px;
+  gap: 6px;
+}
+[data-density="high"] .cs-density-preview button,
+[data-density="high"] .cs-density-preview input,
+[data-density="high"] .cs-density-preview select {
+  min-height: var(--cs-density-control-height-md);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+[data-density="low"] .cs-density-preview {
+  font-size: 15px;
+  gap: 14px;
+}
+[data-density="low"] .cs-density-preview button,
+[data-density="low"] .cs-density-preview input,
+[data-density="low"] .cs-density-preview select {
+  min-height: var(--cs-density-control-height-md);
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}

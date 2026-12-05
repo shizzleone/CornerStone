@@ -1,0 +1,21 @@
+# Cornerstone Design System 1.0 (Universal AI-Ready Reference)
+
+> Tool-agnostic React + TypeScript + Tailwind CSS design system synced 1-to-1 with Figma (`uA8HY4q3iFMK34UimYVg0P`).
+> Works with any AI coding tool: Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, Antigravity, or custom LLMs.
+
+## Golden Rules for Any AI Generator
+1. **No hardcoded one-offs**: Never hardcode raw hex colors, radii, shadows, or ad-hoc button/input/card styles.
+2. **Import from `@cornerstone/design-system`**: Always import `tokens.css` once and compose UI from exported Cornerstone components and patterns.
+3. **Theme-first tokens**: Use `var(--cs-background-base)`, `var(--cs-background-1)`, `var(--cs-label-primary)`, `var(--cs-label-secondary)`, `var(--cs-border-1)`, `var(--cs-button-accent-fill-default)`, and `var(--cs-utility-*-*)` so Light, Dark, and Brand Accent modes work automatically.
+4. **Liquid Glass & Optical Variants**: Use `Button` (`variant="glass" | "glow" | "shiny" | "gradient"`), `Card` (`glass="thin" | "regular" | "thick"`), `Badge` (`appearance="glass"`), `Popover` (`variant="default" | "inverse" | "glass"`), `TopNav` (`variant="glass"`), and `MobileTabBar` (`glass`) where frosted or optical surfaces are needed.
+
+## Machine-Readable Context Files
+- `AGENTS.md` — Universal instructions for Codex, Claude Code, Cursor, Copilot, Windsurf, and Antigravity.
+- `ai/tokens.json` — Complete Light/Dark semantic tokens and primitive scales.
+- `ai/components.json` — Structured component & pattern props, variants, and examples.
+
+## Full Inventory (Cornerstone 1.0)
+- **Foundations (10)**: Color, Effects, Gradients, Grid & Spacing, Icons, Material, Motion, My Logo, Typography, Utilities.
+- **Components (38)**: Accordion, Badge, Breadcrumb, Button, ButtonTab, ButtonTile, ButtonGroup, Card, Checkbox, ColorSelector, ComboBox, Dialog, DigitEntry, DimmingOverlay, FileDrop, InfoLabel, InlineMessage, Link, ListItem, ListMenu, ListTree, PageControl, Pagination, Popover, ProgressBar, ProgressIndicator, Radio/RadioGroup, SegmentedControl, SelectInput, Slider, Stepper, Switch, Tag, TextArea, TextField, Toast, Toolbar, Tooltip.
+- **Patterns (21)**: ActionSheet, AlertDialog, Notifications, BasicCard, BlogCard, EcommerceCard, TeamMemberCard, AreaChart/DonutChart/BarChart, CodeSnippet, ColorPicker, DatePicker, CommandSearch, FormLayout, MobileTabBar, SectionBase, VideoPlayer, DropdownMenu, Sidebar, SearchField, FloatingActionSheet, TopNav.
+- **Miscellaneous (10)**: AppStoreBadge, Avatar/AvatarGroup, BrandLogo, CryptoBadge, EmojiBadge, FileTypeIcon, FlagBadge, Loading, PaymentCard, StatusIndicator.
