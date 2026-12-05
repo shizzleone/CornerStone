@@ -67,3 +67,12 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Feedback, Questions & Support
+- **Email**: [doj82@icloud.com](mailto:doj82@icloud.com)
+- **Issues**: https://github.com/shizzleone/CornerStone/issues
+
+If Cornerstone helps your project, you can also support ongoing development via PayPal:
+
+<img src="public/images/paypal-qr.png" alt="Support Cornerstone via PayPal" width="180" />
+

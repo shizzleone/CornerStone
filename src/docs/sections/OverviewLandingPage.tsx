@@ -6,6 +6,7 @@ import {
   Cpu,
   Eye,
   Figma,
+  Mail,
   Moon,
   ShieldCheck,
   Sparkles,
@@ -1023,6 +1024,71 @@ export function FeatureCard() {
             </Button>
           </div>
         </div>
+
+        {/* Feedback & Support */}
+        <div
+          className="rounded-3xl border p-8 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center"
+          style={{
+            borderColor: 'var(--cs-border-1)',
+            backgroundColor: 'var(--cs-background-base)',
+          }}
+        >
+          <div className="md:col-span-8 space-y-3">
+            <Badge tone="blue">Feedback & Support</Badge>
+            <h3 className="text-[22px] sm:text-[26px] font-bold tracking-[-0.02em] m-0" style={{ color: 'var(--cs-label-primary)' }}>
+              Questions, feedback, or custom requests?
+            </h3>
+            <p className="text-[14.5px] leading-relaxed m-0 max-w-xl" style={{ color: 'var(--cs-label-secondary)' }}>
+              Reach out directly for design system questions, feedback, or collaboration. If Cornerstone helps your workflow, you can also support ongoing updates via PayPal.
+            </p>
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <a
+                href="mailto:doj82@icloud.com"
+                className="inline-flex items-center gap-2 h-10 px-4 rounded-xl text-[13.5px] font-semibold border transition-colors hover:opacity-90"
+                style={{
+                  borderColor: 'var(--cs-border-1)',
+                  backgroundColor: 'var(--cs-background-1)',
+                  color: 'var(--cs-label-primary)',
+                }}
+              >
+                <Mail className="h-4 w-4" />
+                <span>doj82@icloud.com</span>
+              </a>
+              <a
+                href="https://github.com/shizzleone/CornerStone/issues"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 h-10 px-4 rounded-xl text-[13.5px] font-medium border transition-colors hover:opacity-85"
+                style={{
+                  borderColor: 'var(--cs-border-1)',
+                  color: 'var(--cs-label-secondary)',
+                }}
+              >
+                <span>GitHub Issues</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+            </div>
+          </div>
+
+          <div className="md:col-span-4 flex flex-col items-center md:items-end">
+            <div
+              className="rounded-2xl border p-4 flex flex-col items-center gap-2.5 text-center"
+              style={{
+                borderColor: 'var(--cs-border-1)',
+                backgroundColor: 'var(--cs-background-1)',
+              }}
+            >
+              <img
+                src={`${import.meta.env.BASE_URL}images/paypal-qr.png`}
+                alt="PayPal QR Code to support Cornerstone Design System"
+                className="h-36 w-36 rounded-xl object-contain bg-white p-1"
+              />
+              <span className="text-[12px] font-medium" style={{ color: 'var(--cs-label-secondary)' }}>
+                Scan with PayPal to support
+              </span>
+            </div>
+          </div>
+        </div>
       </RevealSection>
 
       {/* ====================================================================
@@ -1033,7 +1099,10 @@ export function FeatureCard() {
           <div className="space-y-2">
             <CornerstoneWordmark height={20} color="var(--cs-label-primary)" />
             <p className="text-[12.5px] m-0" style={{ color: 'var(--cs-label-secondary)' }}>
-              Cornerstone Design System
+              Cornerstone Design System ·{' '}
+              <a href="mailto:doj82@icloud.com" className="underline underline-offset-2 hover:text-[var(--cs-label-primary)]">
+                doj82@icloud.com
+              </a>
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-6 text-[13px] font-medium" style={{ color: 'var(--cs-label-secondary)' }}>
