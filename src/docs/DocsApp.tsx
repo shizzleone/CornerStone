@@ -582,22 +582,40 @@ export const DocsApp: React.FC = () => {
             }}
           >
             {!dockExpanded && (
-              <motion.span
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 rounded-full"
-                animate={{
-                  scale: [1, 1.24, 1],
-                  opacity: [0.5, 0, 0.5],
-                }}
-                transition={{
-                  duration: 2.8,
-                  repeat: Infinity,
-                  ease: 'easeInOut',
-                }}
-                style={{
-                  border: `1.5px solid ${CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff'}`,
-                }}
-              />
+              <>
+                <motion.span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-1 rounded-full"
+                  animate={{
+                    scale: [0.95, 1.45],
+                    opacity: [0.85, 0],
+                  }}
+                  transition={{
+                    duration: 2.2,
+                    repeat: Infinity,
+                    ease: 'easeOut',
+                  }}
+                  style={{
+                    border: `2px solid ${CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff'}`,
+                  }}
+                />
+                <motion.span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 rounded-full"
+                  animate={{
+                    scale: [1, 1.18, 1],
+                    opacity: [0.45, 0.8, 0.45],
+                  }}
+                  transition={{
+                    duration: 2.2,
+                    repeat: Infinity,
+                    ease: 'easeInOut',
+                  }}
+                  style={{
+                    boxShadow: `0 0 18px 2px ${CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff'}`,
+                  }}
+                />
+              </>
             )}
             <AnimatePresence initial={false}>
               {dockExpanded && (
