@@ -451,7 +451,7 @@ export const DocsApp: React.FC = () => {
           {/* Floating hover label pill */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-[88px] left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-full text-[11px] font-semibold text-white border transition-all duration-150"
+            className="pointer-events-none absolute -top-[108px] right-0 whitespace-nowrap px-2.5 py-1 rounded-full text-[11px] font-semibold text-white border transition-all duration-150"
             style={{
               backgroundColor: 'rgba(20, 22, 28, 0.92)',
               borderColor: 'rgba(255, 255, 255, 0.16)',
@@ -464,11 +464,11 @@ export const DocsApp: React.FC = () => {
           </div>
 
           {CORNERSTONE_ACCENTS.map((item, idx) => {
-            // Tight radial horseshoe (-190deg to +10deg, 33.3deg apart) at r=56px with 24px orbs => 8px clear gap + snug to pill
+            // Arc to the top-left of the Eyedropper (-215deg to -75deg) at r=72px so swatches never clip off the right edge
             const total = CORNERSTONE_ACCENTS.length;
-            const angleDeg = -190 + (idx / (total - 1)) * 200;
+            const angleDeg = -215 + (idx / (total - 1)) * 140;
             const rad = (angleDeg * Math.PI) / 180;
-            const radius = 56;
+            const radius = 72;
             const tx = Math.cos(rad) * radius;
             const ty = Math.sin(rad) * radius;
             const active = accent === item.id;
