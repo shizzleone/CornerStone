@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
   Palette,
   Box,
@@ -567,9 +568,11 @@ export const DocsApp: React.FC = () => {
             </div>
           )}
 
-          {/* Vertical Floating Pill (Collapsible from Sliders trigger) */}
-          <div
-            className="relative z-10 flex flex-col items-center p-1.5 rounded-full border transition-all duration-200"
+          {/* Vertical Floating Pill (Collapsible with spring & staggered item animation) */}
+          <motion.div
+            layout
+            transition={{ type: 'spring', stiffness: 420, damping: 30, mass: 0.8 }}
+            className="relative z-10 flex flex-col items-center p-1.5 rounded-full border"
             style={{
               backgroundColor: theme === 'dark' ? 'rgba(26, 28, 36, 0.92)' : 'rgba(23, 23, 25, 0.94)',
               borderColor: 'rgba(255, 255, 255, 0.14)',
@@ -578,81 +581,112 @@ export const DocsApp: React.FC = () => {
               boxShadow: '0 16px 36px -6px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16)',
             }}
           >
-            {dockExpanded && (
-              <div className="flex flex-col items-center gap-1.5 pb-1.5">
-                {/* Top: Eyedropper Accent Picker Trigger */}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFontMenuOpen(false);
-                    setDockOpen((o) => !o);
+            <AnimatePresence initial={false}>
+              {dockExpanded && (
+                <motion.div
+                  key="dock-items"
+                  initial={{ opacity: 0, height: 0 }}
+                  animate={{
+                    opacity: 1,
+                    height: 'auto',
+                    transition: { type: 'spring', stiffness: 420, damping: 30, mass: 0.75 },
                   }}
-                  aria-label="Choose global accent color"
-                  aria-expanded={dockOpen}
-                  title="Choose accent color"
-                  className="relative h-10 w-10 rounded-full inline-flex items-center justify-center text-white cursor-pointer transition-all hover:bg-white/15 active:scale-95"
-                  style={{
-                    backgroundColor: dockOpen ? 'rgba(255, 255, 255, 0.18)' : 'rgba(255, 255, 255, 0.08)',
-                    boxShadow: dockOpen ? 'inset 0 0 0 1.5px rgba(255,255,255,0.28)' : 'inset 0 0 0 1px rgba(255,255,255,0.12)',
+                  exit={{
+                    opacity: 0,
+                    height: 0,
+                    transition: { duration: 0.18, ease: [0.4, 0, 1, 1] },
                   }}
+                  className="overflow-hidden flex flex-col items-center"
                 >
-                  <Pipette className="h-[18px] w-[18px]" />
-                  <span
-                    className="absolute bottom-1.5 right-1.5 h-2 w-2 rounded-full ring-1 ring-black/60"
-                    style={{ backgroundColor: CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff' }}
-                  />
-                </button>
+                  <div className="flex flex-col items-center gap-1.5 pb-1.5">
+                    {/* Top: Eyedropper Accent Picker Trigger */}
+                    <motion.button
+                      type="button"
+                      initial={{ opacity: 0, y: 12, scale: 0.6 }}
+                      animate={{ opacity: 1, y: 0, scale: 1, transition: { type: 'spring', stiffness: 460, damping: 24, delay: 0.09 } }}
+                      exit={{ opacity: 0, y: 8, scale: 0.6, transition: { duration: 0.1 } }}
+                      onClick={() => {
+                        setFontMenuOpen(false);
+                        setDockOpen((o) => !o);
+                      }}
+                      aria-label="Choose global accent color"
+                      aria-expanded={dockOpen}
+                      title="Choose accent color"
+                      className="relative h-10 w-10 rounded-full inline-flex items-center justify-center text-white cursor-pointer transition-colors hover:bg-white/15 active:scale-95"
+                      style={{
+                        backgroundColor: dockOpen ? 'rgba(255, 255, 255, 0.18)' : 'rgba(255, 255, 255, 0.08)',
+                        boxShadow: dockOpen ? 'inset 0 0 0 1.5px rgba(255,255,255,0.28)' : 'inset 0 0 0 1px rgba(255,255,255,0.12)',
+                      }}
+                    >
+                      <Pipette className="h-[18px] w-[18px]" />
+                      <span
+                        className="absolute bottom-1.5 right-1.5 h-2 w-2 rounded-full ring-1 ring-black/60"
+                        style={{ backgroundColor: CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff' }}
+                      />
+                    </motion.button>
 
-                {/* Font Switcher Trigger */}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setDockOpen(false);
-                    setFontMenuOpen((o) => !o);
-                  }}
-                  aria-label="Choose global font family"
-                  aria-expanded={fontMenuOpen}
-                  title={`Font: ${CORNERSTONE_FONTS.find((f) => f.id === font)?.label ?? 'Inter'}`}
-                  className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-all active:scale-95"
-                  style={{
-                    backgroundColor: fontMenuOpen ? 'rgba(255, 255, 255, 0.18)' : 'transparent',
-                  }}
-                >
-                  <Type className="h-[18px] w-[18px]" />
-                </button>
+                    {/* Font Switcher Trigger */}
+                    <motion.button
+                      type="button"
+                      initial={{ opacity: 0, y: 12, scale: 0.6 }}
+                      animate={{ opacity: 1, y: 0, scale: 1, transition: { type: 'spring', stiffness: 460, damping: 24, delay: 0.06 } }}
+                      exit={{ opacity: 0, y: 8, scale: 0.6, transition: { duration: 0.1 } }}
+                      onClick={() => {
+                        setDockOpen(false);
+                        setFontMenuOpen((o) => !o);
+                      }}
+                      aria-label="Choose global font family"
+                      aria-expanded={fontMenuOpen}
+                      title={`Font: ${CORNERSTONE_FONTS.find((f) => f.id === font)?.label ?? 'Inter'}`}
+                      className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-colors active:scale-95"
+                      style={{
+                        backgroundColor: fontMenuOpen ? 'rgba(255, 255, 255, 0.18)' : 'transparent',
+                      }}
+                    >
+                      <Type className="h-[18px] w-[18px]" />
+                    </motion.button>
 
-                {/* Directory / Overview Grid */}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setDockOpen(false);
-                    setFontMenuOpen(false);
-                    setDockExpanded(false);
-                    navigateTab('components');
-                  }}
-                  aria-label="Browse all components"
-                  title="All components"
-                  className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-all active:scale-95"
-                >
-                  <Grip className="h-[18px] w-[18px]" />
-                </button>
+                    {/* Directory / Overview Grid */}
+                    <motion.button
+                      type="button"
+                      initial={{ opacity: 0, y: 12, scale: 0.6 }}
+                      animate={{ opacity: 1, y: 0, scale: 1, transition: { type: 'spring', stiffness: 460, damping: 24, delay: 0.03 } }}
+                      exit={{ opacity: 0, y: 8, scale: 0.6, transition: { duration: 0.1 } }}
+                      onClick={() => {
+                        setDockOpen(false);
+                        setFontMenuOpen(false);
+                        setDockExpanded(false);
+                        navigateTab('components');
+                      }}
+                      aria-label="Browse all components"
+                      title="All components"
+                      className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-colors active:scale-95"
+                    >
+                      <Grip className="h-[18px] w-[18px]" />
+                    </motion.button>
 
-                {/* Light / Dark Theme Toggle */}
-                <button
-                  type="button"
-                  onClick={toggleTheme}
-                  aria-label={theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
-                  title={theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
-                  className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-all active:scale-95"
-                >
-                  {theme === 'light' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
-                </button>
-              </div>
-            )}
+                    {/* Light / Dark Theme Toggle */}
+                    <motion.button
+                      type="button"
+                      initial={{ opacity: 0, y: 12, scale: 0.6 }}
+                      animate={{ opacity: 1, y: 0, scale: 1, transition: { type: 'spring', stiffness: 460, damping: 24, delay: 0 } }}
+                      exit={{ opacity: 0, y: 8, scale: 0.6, transition: { duration: 0.1 } }}
+                      onClick={toggleTheme}
+                      aria-label={theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
+                      title={theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode'}
+                      className="h-10 w-10 rounded-full inline-flex items-center justify-center text-white/80 hover:text-white hover:bg-white/12 cursor-pointer transition-colors active:scale-95"
+                    >
+                      {theme === 'light' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
+                    </motion.button>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
 
             {/* Compact Dock Toggle Button (Sliders when collapsed, X when expanded) */}
-            <button
+            <motion.button
               type="button"
+              whileTap={{ scale: 0.9 }}
               onClick={() => {
                 if (dockExpanded) {
                   setDockOpen(false);
@@ -664,24 +698,42 @@ export const DocsApp: React.FC = () => {
               aria-label={dockExpanded ? 'Collapse theme controls' : 'Open theme & typography controls'}
               aria-expanded={dockExpanded}
               title={dockExpanded ? 'Close controls' : 'Theme, Font & Accent'}
-              className="relative h-10 w-10 rounded-full inline-flex items-center justify-center text-white cursor-pointer transition-all hover:bg-white/15 active:scale-95"
+              className="relative h-10 w-10 rounded-full inline-flex items-center justify-center text-white cursor-pointer transition-colors hover:bg-white/15"
               style={{
                 backgroundColor: dockExpanded ? 'rgba(255, 255, 255, 0.14)' : 'rgba(255, 255, 255, 0.08)',
               }}
             >
-              {dockExpanded ? (
-                <X className="h-[18px] w-[18px]" />
-              ) : (
-                <>
-                  <SlidersHorizontal className="h-[18px] w-[18px]" />
-                  <span
-                    className="absolute bottom-1.5 right-1.5 h-2 w-2 rounded-full ring-1 ring-black/60"
-                    style={{ backgroundColor: CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff' }}
-                  />
-                </>
-              )}
-            </button>
-          </div>
+              <AnimatePresence mode="wait" initial={false}>
+                {dockExpanded ? (
+                  <motion.span
+                    key="close-icon"
+                    initial={{ opacity: 0, rotate: -90, scale: 0.6 }}
+                    animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                    exit={{ opacity: 0, rotate: 90, scale: 0.6 }}
+                    transition={{ duration: 0.15 }}
+                    className="inline-flex items-center justify-center"
+                  >
+                    <X className="h-[18px] w-[18px]" />
+                  </motion.span>
+                ) : (
+                  <motion.span
+                    key="sliders-icon"
+                    initial={{ opacity: 0, rotate: 90, scale: 0.6 }}
+                    animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                    exit={{ opacity: 0, rotate: -90, scale: 0.6 }}
+                    transition={{ duration: 0.15 }}
+                    className="inline-flex items-center justify-center"
+                  >
+                    <SlidersHorizontal className="h-[18px] w-[18px]" />
+                    <span
+                      className="absolute bottom-1.5 right-1.5 h-2 w-2 rounded-full ring-1 ring-black/60"
+                      style={{ backgroundColor: CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff' }}
+                    />
+                  </motion.span>
+                )}
+              </AnimatePresence>
+            </motion.button>
+          </motion.div>
         </div>
       </div>
     </div>
