@@ -568,7 +568,7 @@ export const DocsApp: React.FC = () => {
             </div>
           )}
 
-          {/* Vertical Floating Pill (Collapsible with spring & staggered item animation) */}
+          {/* Vertical Floating Pill (Collapsible with spring, staggered items, & subtle breathing idle cue) */}
           <motion.div
             layout
             transition={{ type: 'spring', stiffness: 420, damping: 30, mass: 0.8 }}
@@ -581,6 +581,24 @@ export const DocsApp: React.FC = () => {
               boxShadow: '0 16px 36px -6px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16)',
             }}
           >
+            {!dockExpanded && (
+              <motion.span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 rounded-full"
+                animate={{
+                  scale: [1, 1.24, 1],
+                  opacity: [0.5, 0, 0.5],
+                }}
+                transition={{
+                  duration: 2.8,
+                  repeat: Infinity,
+                  ease: 'easeInOut',
+                }}
+                style={{
+                  border: `1.5px solid ${CORNERSTONE_ACCENTS.find((a) => a.id === accent)?.hex ?? '#004cff'}`,
+                }}
+              />
+            )}
             <AnimatePresence initial={false}>
               {dockExpanded && (
                 <motion.div
@@ -686,6 +704,13 @@ export const DocsApp: React.FC = () => {
             {/* Compact Dock Toggle Button (Sliders when collapsed, X when expanded) */}
             <motion.button
               type="button"
+              animate={!dockExpanded ? { scale: [1, 1.05, 1] } : { scale: 1 }}
+              transition={
+                !dockExpanded
+                  ? { duration: 2.8, repeat: Infinity, ease: 'easeInOut' }
+                  : { duration: 0.2 }
+              }
+              whileHover={{ scale: 1.08 }}
               whileTap={{ scale: 0.9 }}
               onClick={() => {
                 if (dockExpanded) {
