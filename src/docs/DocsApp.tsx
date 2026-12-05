@@ -445,7 +445,7 @@ export const DocsApp: React.FC = () => {
       )}
 
       {/* Floating Radial Color & Theme Dock (Bottom-Right, collapsible) */}
-      <div ref={dockRef} className="fixed bottom-6 right-6 z-50">
+      <div ref={dockRef} className="fixed bottom-6 right-10 z-50">
         {/* Radial Color Swatch Arc orbiting the Eyedropper */}
         <div className="relative flex flex-col items-center">
           {/* Floating hover label pill */}
