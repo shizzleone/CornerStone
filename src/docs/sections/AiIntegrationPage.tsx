@@ -22,12 +22,12 @@ const TOOL_GUIDES: Record<
     fileLabel: 'Universal Prompt / Install',
     lang: 'bash',
     steps: [
-      'Install `@cornerstone/design-system` (via npm, local path, or Git) and import `tokens.css` once in `main.tsx`.',
+      'Install `@cornerstone/design-system` directly from GitHub (`github:shizzleone/CornerStone`) and import `tokens.css` once in `main.tsx`.',
       'Copy `AGENTS.md`, `llms.txt`, `ai/tokens.json`, and `ai/components.json` into your project root or pass them as context.',
       'Tell any model: "Build using Cornerstone components & `var(--cs-*)` tokens only — zero hardcoded colors or one-off CSS."',
     ],
-    code: `# 1. Install Cornerstone in any React + Vite project
-npm install @cornerstone/design-system lucide-react
+    code: `# 1. Install Cornerstone from GitHub in any React + Vite project
+npm install github:shizzleone/CornerStone lucide-react
 
 # 2. Import tokens once in src/main.tsx
 import '@cornerstone/design-system/tokens.css';

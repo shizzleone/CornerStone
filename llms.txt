@@ -1,6 +1,8 @@
 # Cornerstone Design System 1.0 (Universal AI-Ready Reference)
 
 > Tool-agnostic React + TypeScript + Tailwind CSS design system synced 1-to-1 with Figma (`uA8HY4q3iFMK34UimYVg0P`).
+> Repository: https://github.com/shizzleone/CornerStone · Docs: https://shizzleone.github.io/CornerStone/
+> Install: `npm install github:shizzleone/CornerStone lucide-react`
 > Works with any AI coding tool: Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, Antigravity, or custom LLMs.
 
 ## Golden Rules for Any AI Generator

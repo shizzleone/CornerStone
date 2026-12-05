@@ -16,7 +16,7 @@ Read these files before generating UI in a project using Cornerstone:
 
 ## 3. Quick Start in Any React + Vite Project
 ```bash
-npm install @cornerstone/design-system lucide-react
+npm install github:shizzleone/CornerStone lucide-react
 ```
 
 ```tsx

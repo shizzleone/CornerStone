@@ -2,8 +2,8 @@
 
 An **AI-ready, tool-agnostic** React + TypeScript + Tailwind CSS design system synced 1-to-1 with Figma (`Cornerstone-Design-System`). Works seamlessly with **any** AI coding tool or generator (Cursor, Claude Code, OpenAI Codex, GitHub Copilot, Windsurf, Antigravity, or custom LLM prompts).
 
+- **Live Documentation**: https://shizzleone.github.io/CornerStone/
 - **Repository**: https://github.com/shizzleone/CornerStone
-- **Live Documentation (GitHub Pages)**: https://shizzleone.github.io/CornerStone/
 
 ## Inventory
 - **Foundations (10)**: Light & Dark Theme CSS variables (`--cs-*`), Primitive colors, Inter Variable typography, Spacing, Radii, Shadows, Gradients, Materials, and Physics Motion.
@@ -11,15 +11,54 @@ An **AI-ready, tool-agnostic** React + TypeScript + Tailwind CSS design system s
 - **Patterns (21)**: Composed layouts, cards, charts, pickers, notifications, overlays, and navigation exported from `src/patterns`.
 - **Miscellaneous (5)**: Brand logos, avatars, crypto icons, flags, file types, payment cards, loading states, and status indicators exported from `src/misc`.
 
-## Use With Any AI Generator
+## Installation & Quick Start
+
+### 1. Install from GitHub
+```bash
+npm install github:shizzleone/CornerStone lucide-react
+```
+
+### 2. Import CSS Tokens Once (`src/main.tsx`)
+```tsx
+import '@cornerstone/design-system/tokens.css';
+```
+
+### 3. Use Components, Patterns & Theme Helpers
+```tsx
+import {
+  Button,
+  Card,
+  Badge,
+  setCornerstoneTheme,
+  setCornerstoneAccent,
+} from '@cornerstone/design-system';
+
+export function Example() {
+  return (
+    <Card padding="lg">
+      <Badge appearance="glass">New</Badge>
+      <Button variant="primary" onClick={() => setCornerstoneTheme('dark')}>
+        Switch to Dark Mode
+      </Button>
+    </Card>
+  );
+}
+```
+
+## Use With Any AI Agent
 Cornerstone ships with open, vendor-neutral machine manifests:
 - **`AGENTS.md`** — Universal agent rules (supported by Codex, Claude Code, Cursor, Copilot, Windsurf, and Antigravity).
 - **`llms.txt`** — Concise LLM index & inventory.
 - **`ai/tokens.json`** — Machine-readable Light/Dark token graph.
 - **`ai/components.json`** — Component & pattern props/variants manifest.
 
-## Run Locally
+Point any AI assistant at these files (or copy `AGENTS.md` + `llms.txt` into your project root) and prompt:
+> *"Build this UI strictly using `@cornerstone/design-system` components and `var(--cs-*)` tokens — zero hardcoded colors or one-off CSS."*
+
+## Run the Docs Locally
 ```bash
+git clone https://github.com/shizzleone/CornerStone.git
+cd CornerStone
 npm install
 npm run dev
 ```
@@ -28,6 +67,3 @@ npm run dev
 ```bash
 npm run build
 ```
-
-## GitHub Pages Deployment
-Pushing to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the documentation site and deploys it to GitHub Pages. To enable it in GitHub, go to **Settings → Pages → Source** and select **GitHub Actions**.
