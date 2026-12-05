@@ -82,7 +82,13 @@ export const DocsApp: React.FC = () => {
     components: true,
     patterns: true,
   });
-  const [theme, setTheme] = useState<CornerstoneThemeMode>('light');
+  const [theme, setTheme] = useState<CornerstoneThemeMode>(() => {
+    try {
+      const saved = window.localStorage.getItem('cs-theme');
+      if (saved === 'light' || saved === 'dark') return saved;
+    } catch {}
+    return 'dark';
+  });
   const [accent, setAccent] = useState<CornerstoneAccentColor>('blue');
   const [font, setFont] = useState<CornerstoneFontId>('inter');
   const [density, setDensity] = useState<CornerstoneDensity>('medium');
@@ -121,6 +127,9 @@ export const DocsApp: React.FC = () => {
 
   useEffect(() => {
     setCornerstoneTheme(theme);
+    try {
+      window.localStorage.setItem('cs-theme', theme);
+    } catch {}
   }, [theme]);
 
   useEffect(() => {
