@@ -154,10 +154,10 @@ export function CarouselDots() {
     ],
     Preview: () => {
       const slides = [
-        { src: '/images/blog-cover.jpg', caption: 'Minimalist Studio Architecture' },
-        { src: '/images/ecommerce-product.jpg', caption: 'Cornerstone Studio ANC' },
-        { src: '/images/video-poster.jpg', caption: 'Workspace Design Display' },
-        { src: '/images/avatar-maya.jpg', caption: 'Design Systems Team' },
+        { src: './images/blog-cover.jpg', caption: 'Minimalist Studio Architecture' },
+        { src: './images/ecommerce-product.jpg', caption: 'Cornerstone Studio ANC' },
+        { src: './images/video-poster.jpg', caption: 'Workspace Design Display' },
+        { src: './images/avatar-maya.jpg', caption: 'Design Systems Team' },
       ];
       const [idx, setIdx] = useState(0);
       const step = (dir: -1 | 1) => setIdx((i) => (i + dir + slides.length) % slides.length);
@@ -861,7 +861,7 @@ export function AllToasts() {
       { name: 'state', type: "'default' | 'information' | 'error' | 'warning' | 'success' | 'loading' | 'inverse' | 'avatar'", defaultVal: "'default'", description: 'Matches all 8 Figma Toast states.' },
       { name: 'title', type: 'string', defaultVal: 'required', description: 'Primary notification headline.' },
       { name: 'description', type: 'string', defaultVal: 'undefined', description: 'Optional message body.' },
-      { name: 'avatarSrc', type: 'string', defaultVal: "'/images/avatar-maya.jpg'", description: 'Portrait URL for avatar state.' },
+      { name: 'avatarSrc', type: 'string', defaultVal: "'./images/avatar-maya.jpg'", description: 'Portrait URL for avatar state.' },
       { name: 'onDismiss', type: '() => void', defaultVal: 'undefined', description: 'Shows dismiss × button when provided.' },
     ],
     Preview: () => {

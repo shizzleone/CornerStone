@@ -628,7 +628,7 @@ export const EffectsFoundationPage: React.FC = () => {
               style={{ borderColor: 'var(--cs-border-1)', backgroundColor: 'var(--cs-background-base)' }}
             >
               <div className="relative h-44 p-5 flex items-center justify-center overflow-hidden">
-                <img src="/images/blog-cover.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+                <img src="./images/blog-cover.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
                 <div
                   className="relative z-10 w-full p-4 rounded-xl border text-center"
                   style={{

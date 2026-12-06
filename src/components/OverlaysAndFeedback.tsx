@@ -738,7 +738,7 @@ export const Toast: React.FC<ToastProps> = ({
   description,
   state,
   tone,
-  avatarSrc = '/images/avatar-maya.jpg',
+  avatarSrc = './images/avatar-maya.jpg',
   onDismiss,
   action,
   className,

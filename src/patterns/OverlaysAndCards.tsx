@@ -222,25 +222,25 @@ export const PaymentActionSheet: React.FC<{
 
 const MEDIA_SLIDES = [
   {
-    src: '/images/blog-cover.jpg',
+    src: './images/blog-cover.jpg',
     title: 'Get instant notification!',
     body: 'Stay ahead with real-time updates whenever design tokens or components ship.',
     cta: 'Enable alerts',
   },
   {
-    src: '/images/ecommerce-product.jpg',
+    src: './images/ecommerce-product.jpg',
     title: 'Precision hardware meets UI',
     body: 'Consistent Light & Dark surfaces crafted from 238 live Figma variables.',
     cta: 'Explore tokens',
   },
   {
-    src: '/images/video-poster.jpg',
+    src: './images/video-poster.jpg',
     title: 'Built for AI-first workflows',
     body: 'Zero hardcoded one-offs — every new app starts from Cornerstone.',
     cta: 'View components',
   },
   {
-    src: '/images/avatar-maya.jpg',
+    src: './images/avatar-maya.jpg',
     title: 'Collaborate seamlessly',
     body: 'Shared documentation, interactive examples, and copyable TSX in one place.',
     cta: 'Get started',
@@ -495,8 +495,8 @@ export const BlogCard: React.FC<{
   excerpt,
   author,
   date,
-  imageSrc = '/images/blog-cover.jpg',
-  authorAvatarSrc = '/images/avatar-maya.jpg',
+  imageSrc = './images/blog-cover.jpg',
+  authorAvatarSrc = './images/avatar-maya.jpg',
 }) => (
   <Card interactive padding="none" className="overflow-hidden flex flex-col">
     <div className="relative h-44 w-full overflow-hidden">
@@ -533,7 +533,7 @@ export const EcommerceCard: React.FC<{
   category,
   price,
   rating = '4.9',
-  imageSrc = '/images/ecommerce-product.jpg',
+  imageSrc = './images/ecommerce-product.jpg',
   onAdd,
 }) => (
   <Card interactive padding="none" className="overflow-hidden">
@@ -579,7 +579,7 @@ export const TeamMemberCard: React.FC<{
   email = 'noah@cornerstone.dev',
   bio = 'Principal designer with over 8 years of expertise in crafting dynamic design systems and web applications.',
   skills = ['Web development', 'UI/UX'],
-  avatarSrc = '/images/avatar-alex.jpg',
+  avatarSrc = './images/avatar-alex.jpg',
   variant = 'modern',
   layout = 'vertical',
   dark = false,
@@ -1202,7 +1202,7 @@ export const FloatingActionSheet: React.FC<{
 }> = ({
   userName = 'John Snow',
   userEmail = 'Johnsnow@voit.io',
-  avatarSrc = '/images/avatar-daniel.jpg',
+  avatarSrc = './images/avatar-daniel.jpg',
   activeId = 'home',
   onSelect,
   onClose,

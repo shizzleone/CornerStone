@@ -10,7 +10,7 @@ export const MEMOJI = [
 ] as const;
 export type MemojiId = (typeof MEMOJI)[number];
 
-export const memojiSrc = (id: MemojiId) => `/memoji/${id}.png`;
+export const memojiSrc = (id: MemojiId) => `./memoji/${id}.png`;
 
 /** A stable memoji for any name or index, so the same person keeps the same face. */
 export function memojiFor(key: string | number): MemojiId {

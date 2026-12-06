@@ -61,9 +61,9 @@ export function TeamAvatars() {
     ],
     Preview: () => (
       <div className="flex flex-wrap items-center gap-4">
-        <Avatar name="Daniel Johnson" src="/images/avatar-daniel.jpg" size="sm" status="online" />
-        <Avatar name="Maya Lin" src="/images/avatar-maya.jpg" size="md" status="away" />
-        <Avatar name="Alex Rivera" src="/images/avatar-alex.jpg" size="lg" status="busy" />
+        <Avatar name="Daniel Johnson" src="./images/avatar-daniel.jpg" size="sm" status="online" />
+        <Avatar name="Maya Lin" src="./images/avatar-maya.jpg" size="md" status="away" />
+        <Avatar name="Alex Rivera" src="./images/avatar-alex.jpg" size="lg" status="busy" />
         <AvatarGroup names={['Daniel Johnson', 'Maya Lin', 'Alex Rivera', 'Sam Chen', 'Taylor Park']} />
       </div>
     ),

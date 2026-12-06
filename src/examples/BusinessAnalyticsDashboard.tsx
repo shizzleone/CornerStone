@@ -71,7 +71,7 @@ export const BusinessAnalyticsDashboard: React.FC = () => {
         ]}
         footer={
           <div className="flex items-center justify-between pt-2">
-            <ProfileImage name="Daniel Johnson" role="Admin" src="/images/avatar-daniel.jpg" />
+            <ProfileImage name="Daniel Johnson" role="Admin" src="./images/avatar-daniel.jpg" />
             <MoreVertical className="h-4 w-4" style={{ color: 'var(--cs-label-secondary)' }} />
           </div>
         }

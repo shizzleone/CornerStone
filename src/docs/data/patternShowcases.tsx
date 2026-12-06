@@ -112,9 +112,9 @@ export const SectionBaseShowcase: React.FC = () => {
   };
 
   const slides = [
-    { title: 'Token-First Foundations', subtitle: '400+ synced Light & Dark variables from Figma.', img: '/images/blog-cover.jpg' },
-    { title: 'Precision Hardware Craft', subtitle: 'Tactile surfaces, subtle elevation, and fluid spring motion.', img: '/images/ecommerce-product.jpg' },
-    { title: 'Cinematic Media Patterns', subtitle: 'Ready-to-ship video players, carousels, and galleries.', img: '/images/video-poster.jpg' },
+    { title: 'Token-First Foundations', subtitle: '400+ synced Light & Dark variables from Figma.', img: './images/blog-cover.jpg' },
+    { title: 'Precision Hardware Craft', subtitle: 'Tactile surfaces, subtle elevation, and fluid spring motion.', img: './images/ecommerce-product.jpg' },
+    { title: 'Cinematic Media Patterns', subtitle: 'Ready-to-ship video players, carousels, and galleries.', img: './images/video-poster.jpg' },
   ];
 
   return (
@@ -258,7 +258,7 @@ export const SectionBaseShowcase: React.FC = () => {
             <Card padding={heroDesign.startsWith('full') ? 'none' : 'lg'} className="overflow-hidden" style={{ borderRadius: 'var(--cs-radius-xlarge)' }}>
               {heroDesign === 'full-page' && (
                 <div className="relative h-[380px] flex items-center justify-center text-center p-8 text-white">
-                  <img src="/images/blog-cover.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+                  <img src="./images/blog-cover.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
                   <div className="absolute inset-0 bg-black/50" />
                   <div className="relative z-10 max-w-xl space-y-4">
                     <Badge tone="blue" style={{ backgroundColor: 'rgba(255,255,255,0.2)', color: '#fff' }}>Full Page Hero</Badge>
@@ -277,7 +277,7 @@ export const SectionBaseShowcase: React.FC = () => {
                     <p className="text-[13.5px]" style={{ color: 'var(--cs-label-secondary)' }}>Centered editorial header paired with an edge-to-edge full-width media strip.</p>
                     <div className="flex justify-center gap-2"><Button variant="primary" size="sm">Start Free</Button><Button variant="secondary" size="sm">Watch Demo</Button></div>
                   </div>
-                  <img src="/images/blog-cover.jpg" alt="" className={heroDesign === 'full-thin' ? 'w-full h-40 object-cover' : 'w-full h-64 object-cover'} />
+                  <img src="./images/blog-cover.jpg" alt="" className={heroDesign === 'full-thin' ? 'w-full h-40 object-cover' : 'w-full h-64 object-cover'} />
                 </div>
               )}
               {heroDesign === 'default' && (
@@ -288,7 +288,7 @@ export const SectionBaseShowcase: React.FC = () => {
                     <p className="text-[13.5px]" style={{ color: 'var(--cs-label-secondary)' }}>Contained rounded media frame below centered Display heading and dual actions.</p>
                     <div className="flex justify-center gap-2.5"><Button variant="primary" size="sm">Get Started</Button><Button variant="secondary" size="sm">Documentation</Button></div>
                   </div>
-                  <img src="/images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl border" style={{ borderColor: 'var(--cs-border-1)' }} />
+                  <img src="./images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl border" style={{ borderColor: 'var(--cs-border-1)' }} />
                 </div>
               )}
               {(heroDesign === 'align-left' || heroDesign === 'align-right') && (
@@ -299,7 +299,7 @@ export const SectionBaseShowcase: React.FC = () => {
                     <p className="text-[13.5px]" style={{ color: 'var(--cs-label-secondary)' }}>Asymmetric 50/50 hero pairing structured copy on one side with studio photography on the other.</p>
                     <div className="flex gap-2"><Button variant="accent" size="sm">Get Started</Button><Button variant="secondary" size="sm">Learn More</Button></div>
                   </div>
-                  <img src="/images/ecommerce-product.jpg" alt="" className="w-full h-60 object-cover rounded-2xl border" style={{ borderColor: 'var(--cs-border-1)' }} />
+                  <img src="./images/ecommerce-product.jpg" alt="" className="w-full h-60 object-cover rounded-2xl border" style={{ borderColor: 'var(--cs-border-1)' }} />
                 </div>
               )}
             </Card>
@@ -333,7 +333,7 @@ export const SectionBaseShowcase: React.FC = () => {
                     <p className="text-[13.5px] leading-relaxed" style={{ color: 'var(--cs-label-secondary)' }}>Swap orientation cleanly between Image Left and Image Right while keeping vertical rhythm intact.</p>
                     <Button size="sm" variant="accent">Inspect Tokens</Button>
                   </div>
-                  <img src="/images/ecommerce-product.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
+                  <img src="./images/ecommerce-product.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
                 </div>
               )}
               {(imgTextDesign === 'image-top' || imgTextDesign === 'image-bottom') && (
@@ -344,20 +344,20 @@ export const SectionBaseShowcase: React.FC = () => {
                     </h3>
                     <p className="text-[13.5px]" style={{ color: 'var(--cs-label-secondary)' }}>Stacked full-width editorial block with clean typography hierarchy.</p>
                   </div>
-                  <img src="/images/blog-cover.jpg" alt="" className={`${imgTextDesign === 'image-top' ? 'order-1' : 'order-2'} w-full h-52 object-cover rounded-2xl`} />
+                  <img src="./images/blog-cover.jpg" alt="" className={`${imgTextDesign === 'image-top' ? 'order-1' : 'order-2'} w-full h-52 object-cover rounded-2xl`} />
                 </div>
               )}
               {imgTextDesign === '1-big-2-small' && (
                 <div className={`grid gap-4 ${isMob ? 'grid-cols-1' : 'grid-cols-3'}`}>
                   <div className={isMob ? 'space-y-2' : 'col-span-2 space-y-2'}>
-                    <img src="/images/blog-cover.jpg" alt="" className="w-full h-60 object-cover rounded-2xl" />
+                    <img src="./images/blog-cover.jpg" alt="" className="w-full h-60 object-cover rounded-2xl" />
                     <div className="text-[15px] font-bold">Primary Feature Story</div>
                     <p className="text-[12.5px] m-0" style={{ color: 'var(--cs-label-secondary)' }}>Lead editorial block paired with two compact side highlights.</p>
                   </div>
                   <div className="space-y-4">
                     {[
-                      { img: '/images/ecommerce-product.jpg', t: 'Hardware Craft' },
-                      { img: '/images/video-poster.jpg', t: 'Film & Motion' },
+                      { img: './images/ecommerce-product.jpg', t: 'Hardware Craft' },
+                      { img: './images/video-poster.jpg', t: 'Film & Motion' },
                     ].map((it) => (
                       <div key={it.t} className="space-y-1.5">
                         <img src={it.img} alt="" className="w-full h-24 object-cover rounded-xl" />
@@ -371,7 +371,7 @@ export const SectionBaseShowcase: React.FC = () => {
                 <div className={`grid gap-4 ${isMob ? 'grid-cols-1' : 'grid-cols-4'}`}>
                   {['Tokens', 'Primitives', 'Patterns', 'Motion'].map((t, i) => (
                     <div key={t} className="space-y-2">
-                      <img src={i % 2 === 0 ? '/images/blog-cover.jpg' : '/images/ecommerce-product.jpg'} alt="" className="w-full h-28 object-cover rounded-xl" />
+                      <img src={i % 2 === 0 ? './images/blog-cover.jpg' : './images/ecommerce-product.jpg'} alt="" className="w-full h-28 object-cover rounded-xl" />
                       <div className="text-[13.5px] font-bold">{t}</div>
                       <p className="text-[12px] m-0" style={{ color: 'var(--cs-label-secondary)' }}>Structured 4-column image + caption grid.</p>
                     </div>
@@ -401,16 +401,16 @@ export const SectionBaseShowcase: React.FC = () => {
           />
           <div className={frameCls}>
             <Card padding="lg" className="space-y-4" style={{ borderRadius: 'var(--cs-radius-xlarge)' }}>
-              {imgBasedDesign === '1-large' && <img src="/images/blog-cover.jpg" alt="" className="w-full h-64 object-cover rounded-2xl" />}
+              {imgBasedDesign === '1-large' && <img src="./images/blog-cover.jpg" alt="" className="w-full h-64 object-cover rounded-2xl" />}
               {imgBasedDesign === '2-large' && (
                 <div className={`grid gap-4 ${isMob ? 'grid-cols-1' : 'grid-cols-2'}`}>
-                  <img src="/images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
-                  <img src="/images/ecommerce-product.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
+                  <img src="./images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
+                  <img src="./images/ecommerce-product.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
                 </div>
               )}
               {imgBasedDesign === '3-medium' && (
                 <div className={`grid gap-4 ${isMob ? 'grid-cols-1' : 'grid-cols-3'}`}>
-                  {['/images/blog-cover.jpg', '/images/ecommerce-product.jpg', '/images/video-poster.jpg'].map((src, i) => (
+                  {['./images/blog-cover.jpg', './images/ecommerce-product.jpg', './images/video-poster.jpg'].map((src, i) => (
                     <img key={i} src={src} alt="" className="w-full h-44 object-cover rounded-2xl" />
                   ))}
                 </div>
@@ -418,7 +418,7 @@ export const SectionBaseShowcase: React.FC = () => {
               {(imgBasedDesign === 'grid-4' || imgBasedDesign === 'grid-6') && (
                 <div className={`grid gap-3 ${isMob ? 'grid-cols-2' : imgBasedDesign === 'grid-4' ? 'grid-cols-2' : 'grid-cols-3'}`}>
                   {Array.from({ length: imgBasedDesign === 'grid-4' ? 4 : 6 }).map((_, i) => (
-                    <img key={i} src={['/images/blog-cover.jpg', '/images/ecommerce-product.jpg', '/images/video-poster.jpg'][i % 3]} alt="" className="w-full h-36 object-cover rounded-xl" />
+                    <img key={i} src={['./images/blog-cover.jpg', './images/ecommerce-product.jpg', './images/video-poster.jpg'][i % 3]} alt="" className="w-full h-36 object-cover rounded-xl" />
                   ))}
                 </div>
               )}
@@ -429,7 +429,7 @@ export const SectionBaseShowcase: React.FC = () => {
                     <p className="text-[13px]" style={{ color: 'var(--cs-label-secondary)' }}>Compact left anchor column with wide right-aligned gallery showcase.</p>
                   </div>
                   <div className={isMob ? '' : 'col-span-8'}>
-                    <img src="/images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
+                    <img src="./images/blog-cover.jpg" alt="" className="w-full h-56 object-cover rounded-2xl" />
                   </div>
                 </div>
               )}
@@ -719,7 +719,7 @@ export const VideoPlayerShowcase: React.FC = () => {
             subtitle="Documentary"
             authorName="Lara McKensy"
             authorRole="UX/UI Designer"
-            authorAvatarSrc="/images/avatar-maya.jpg"
+            authorAvatarSrc="./images/avatar-maya.jpg"
             durationSeconds={6267}
           />
         </div>
@@ -764,7 +764,7 @@ export const VideoPlayerShowcase: React.FC = () => {
           {/* Advanced Header */}
           <div className="flex items-center justify-between pb-4 border-b border-white/10">
             <div className="flex items-center gap-2.5">
-              <img src="/images/avatar-maya.jpg" alt="Lara McKensy" className="h-9 w-9 rounded-full object-cover" />
+              <img src="./images/avatar-maya.jpg" alt="Lara McKensy" className="h-9 w-9 rounded-full object-cover" />
               <div>
                 <div className="text-[13px] font-semibold">Lara McKensy</div>
                 <div className="text-[11px] text-white/70">UX/UI Designer</div>
@@ -1763,7 +1763,7 @@ export const MenuShowcase: React.FC = () => {
                 <span className={beakCls} style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }} />
                 <div className="flex items-center justify-between pb-2 border-b" style={{ borderColor: 'var(--cs-border-1)' }}>
                   <div className="flex items-center gap-2.5">
-                    <Avatar name="John Snow" src="/images/avatar-daniel.jpg" size="sm" />
+                    <Avatar name="John Snow" src="./images/avatar-daniel.jpg" size="sm" />
                     <div className="leading-tight">
                       <div className="text-[13px] font-semibold">John Snow</div>
                       <div className="text-[11px]" style={{ color: 'var(--cs-label-secondary)' }}>John@voit.io</div>
@@ -1791,7 +1791,7 @@ export const MenuShowcase: React.FC = () => {
                 <span className={beakCls} style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }} />
                 <div className="flex items-center justify-between pb-2 border-b" style={{ borderColor: 'var(--cs-border-1)' }}>
                   <div className="flex items-center gap-2.5">
-                    <Avatar name="John Snow" src="/images/avatar-daniel.jpg" size="sm" />
+                    <Avatar name="John Snow" src="./images/avatar-daniel.jpg" size="sm" />
                     <div className="leading-tight">
                       <div className="text-[13px] font-semibold">John Snow</div>
                       <div className="text-[11px]" style={{ color: 'var(--cs-label-secondary)' }}>John@voit.io</div>
@@ -1822,8 +1822,8 @@ export const MenuShowcase: React.FC = () => {
               <div className="relative mt-3 w-full max-w-[280px] p-3.5 rounded-2xl border space-y-2.5" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-lg)' }}>
                 <span className={beakCls} style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }} />
                 {[
-                  { id: 'john' as const, name: 'John Snow', email: 'John@voit.io', src: '/images/avatar-daniel.jpg' },
-                  { id: 'maria' as const, name: 'Maria Oslo', email: 'Maria@voit.io', src: '/images/avatar-maya.jpg' },
+                  { id: 'john' as const, name: 'John Snow', email: 'John@voit.io', src: './images/avatar-daniel.jpg' },
+                  { id: 'maria' as const, name: 'Maria Oslo', email: 'Maria@voit.io', src: './images/avatar-maya.jpg' },
                 ].map((acc) => (
                   <button
                     key={acc.id}
@@ -2173,7 +2173,7 @@ export const EcommerceCardShowcase: React.FC = () => {
                 style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-sm)' }}
               >
                 <div className="relative h-[280px] w-full overflow-hidden" style={{ backgroundColor: '#f3f3f3' }}>
-                  <img src="/images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
+                  <img src="./images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold" style={{ backgroundColor: '#ffd11a', color: '#171717' }}>
                     Best seller
                   </span>
@@ -2236,7 +2236,7 @@ export const EcommerceCardShowcase: React.FC = () => {
                   </button>
                 </div>
                 <div className="relative h-[230px] w-full rounded-2xl overflow-hidden" style={{ backgroundColor: '#f3f3f3' }}>
-                  <img src="/images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
+                  <img src="./images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
                   <span className="absolute bottom-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold" style={{ backgroundColor: '#ffd11a', color: '#171717' }}>
                     Best seller
                   </span>
@@ -2268,7 +2268,7 @@ export const EcommerceCardShowcase: React.FC = () => {
                 style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-sm)' }}
               >
                 <div className="relative w-[165px] shrink-0 overflow-hidden" style={{ backgroundColor: '#f3f3f3' }}>
-                  <img src="/images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
+                  <img src="./images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
                   <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full text-[10px] font-semibold" style={{ backgroundColor: '#ffd11a', color: '#171717' }}>
                     Best seller
                   </span>
@@ -2314,7 +2314,7 @@ export const EcommerceCardShowcase: React.FC = () => {
                 style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-sm)' }}
               >
                 <div className="relative w-[170px] shrink-0 rounded-xl overflow-hidden" style={{ backgroundColor: '#f3f3f3' }}>
-                  <img src="/images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
+                  <img src="./images/ecommerce-product.jpg" alt="UrbanEdge" className="w-full h-full object-cover" />
                   <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-semibold" style={{ backgroundColor: '#ffd11a', color: '#171717' }}>
                     Best seller
                   </span>
@@ -2368,7 +2368,7 @@ export const EcommerceCardShowcase: React.FC = () => {
             {/* Morphism */}
             <div className="space-y-2">
               <div className="relative h-[240px] w-[240px] rounded-2xl overflow-hidden border group cursor-pointer" style={{ borderColor: 'var(--cs-border-1)' }}>
-                <img src="/images/ecommerce-product.jpg" alt="Clothes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <img src="./images/ecommerce-product.jpg" alt="Clothes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/55 to-transparent backdrop-blur-[4px]" />
                 <div className="absolute inset-x-4 bottom-4 flex items-center justify-between">
                   <span className="text-[18px] font-bold text-white">Clothes</span>
@@ -2386,7 +2386,7 @@ export const EcommerceCardShowcase: React.FC = () => {
                 style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}
               >
                 <div className="h-[168px] w-full rounded-xl overflow-hidden">
-                  <img src="/images/ecommerce-product.jpg" alt="Clothes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <img src="./images/ecommerce-product.jpg" alt="Clothes" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 </div>
                 <div className="flex items-center justify-between px-1.5 pt-1">
                   <span className="text-[17px] font-bold" style={{ color: 'var(--cs-label-primary)' }}>Clothes</span>
@@ -2415,7 +2415,7 @@ export const EcommerceCardShowcase: React.FC = () => {
               style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}
             >
               <Checkbox checked={cartChecked} onChange={setCartChecked} />
-              <img src="/images/ecommerce-product.jpg" alt="Cart item" className="h-24 w-24 rounded-xl object-cover shrink-0" />
+              <img src="./images/ecommerce-product.jpg" alt="Cart item" className="h-24 w-24 rounded-xl object-cover shrink-0" />
               <div className="flex-1 min-w-0 space-y-2">
                 <div>
                   <div className="text-[15px] font-bold" style={{ color: 'var(--cs-label-primary)' }}>UrbanEdge Men&apos;s T-Shirt Collection</div>
@@ -2468,7 +2468,7 @@ export const EcommerceCardShowcase: React.FC = () => {
             >
               <div className="flex items-start gap-3">
                 <div className="pt-6"><Checkbox checked={cartChecked} onChange={setCartChecked} /></div>
-                <img src="/images/ecommerce-product.jpg" alt="Cart item" className="h-16 w-16 rounded-xl object-cover shrink-0" />
+                <img src="./images/ecommerce-product.jpg" alt="Cart item" className="h-16 w-16 rounded-xl object-cover shrink-0" />
                 <div className="flex-1 min-w-0">
                   <div className="flex items-start justify-between gap-2">
                     <div className="text-[13.5px] font-bold leading-snug" style={{ color: 'var(--cs-label-primary)' }}>
@@ -2555,7 +2555,7 @@ export const BlogCardShowcase: React.FC = () => {
               style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-sm)' }}
             >
               <div className="h-[245px] w-full rounded-2xl overflow-hidden">
-                <img src="/images/blog-cover.jpg" alt="Blog cover" className={`w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
+                <img src="./images/blog-cover.jpg" alt="Blog cover" className={`w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
               </div>
               <div className="p-3 pt-3.5 space-y-2">
                 <div className="flex items-start justify-between gap-2">
@@ -2580,7 +2580,7 @@ export const BlogCardShowcase: React.FC = () => {
               className={`group relative h-[412px] w-full rounded-3xl overflow-hidden border cursor-pointer transition-all duration-300 ${stateCls}`}
               style={{ borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-md)' }}
             >
-              <img src="/images/blog-cover.jpg" alt="Blog cover" className={`absolute inset-0 w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
+              <img src="./images/blog-cover.jpg" alt="Blog cover" className={`absolute inset-0 w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10" />
               <span className="absolute top-3.5 right-3.5 h-9 w-9 rounded-full bg-white/85 backdrop-blur-sm text-[#171717] inline-flex items-center justify-center shadow-sm transition-transform duration-200 group-hover:scale-105">
                 <ArrowUpRight className="h-4 w-4" />
@@ -2610,7 +2610,7 @@ export const BlogCardShowcase: React.FC = () => {
               style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-sm)' }}
             >
               <div className="sm:w-[215px] h-[150px] sm:h-auto shrink-0 rounded-2xl overflow-hidden">
-                <img src="/images/blog-cover.jpg" alt="Blog cover" className={`w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
+                <img src="./images/blog-cover.jpg" alt="Blog cover" className={`w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
               </div>
               <div className="py-2 pr-2 flex-1 flex flex-col justify-between gap-2">
                 <div className="flex items-start justify-between gap-2">
@@ -2635,7 +2635,7 @@ export const BlogCardShowcase: React.FC = () => {
               className={`group relative h-[168px] w-full max-w-[580px] rounded-3xl overflow-hidden border cursor-pointer transition-all duration-300 ${stateCls}`}
               style={{ borderColor: 'var(--cs-border-1)', boxShadow: 'var(--cs-shadow-md)' }}
             >
-              <img src="/images/blog-cover.jpg" alt="Blog cover" className={`absolute inset-0 w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
+              <img src="./images/blog-cover.jpg" alt="Blog cover" className={`absolute inset-0 w-full h-full object-cover transition-transform duration-500 ${imgZoomCls}`} />
               <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/15" />
               <span className="absolute top-3.5 right-3.5 h-9 w-9 rounded-full bg-white/85 backdrop-blur-sm text-[#171717] inline-flex items-center justify-center shadow-sm transition-transform duration-200 group-hover:scale-105">
                 <ArrowUpRight className="h-4 w-4" />

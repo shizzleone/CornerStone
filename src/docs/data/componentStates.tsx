@@ -238,9 +238,9 @@ export const COMPONENT_STATES_MAP: Record<string, StateSpecimen[]> = {
     { state: 'Expanded', render: () => <Accordion defaultOpen={['1']} items={[{ id: '1', title: 'Expanded section', content: 'Visible panel body copy.' }]} className="w-full" />, code: `<Accordion defaultOpen={['1']} items={[{ id: '1', title: 'Expanded section', content: 'Visible panel body copy.' }]} />` },
   ],
   'aspect-ratio': [
-    { state: '16:9 Widescreen', render: () => <AspectRatio ratio="16/9" className="w-40"><img src="/images/blog-cover.jpg" alt="16:9" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="16/9"><img src="/images/blog-cover.jpg" alt="16:9" /></AspectRatio>` },
-    { state: '4:3 Product', render: () => <AspectRatio ratio="4/3" className="w-36"><img src="/images/ecommerce-product.jpg" alt="4:3" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="4/3"><img src="/images/ecommerce-product.jpg" alt="4:3" /></AspectRatio>` },
-    { state: '1:1 Square', render: () => <AspectRatio ratio="1/1" className="w-24"><img src="/images/avatar-maya.jpg" alt="1:1" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="1/1"><img src="/images/avatar-maya.jpg" alt="1:1" /></AspectRatio>` },
+    { state: '16:9 Widescreen', render: () => <AspectRatio ratio="16/9" className="w-40"><img src="./images/blog-cover.jpg" alt="16:9" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="16/9"><img src="./images/blog-cover.jpg" alt="16:9" /></AspectRatio>` },
+    { state: '4:3 Product', render: () => <AspectRatio ratio="4/3" className="w-36"><img src="./images/ecommerce-product.jpg" alt="4:3" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="4/3"><img src="./images/ecommerce-product.jpg" alt="4:3" /></AspectRatio>` },
+    { state: '1:1 Square', render: () => <AspectRatio ratio="1/1" className="w-24"><img src="./images/avatar-maya.jpg" alt="1:1" className="h-full w-full object-cover" /></AspectRatio>, code: `<AspectRatio ratio="1/1"><img src="./images/avatar-maya.jpg" alt="1:1" /></AspectRatio>` },
   ],
   breadcrumb: [
     { state: 'Slash Separator', render: () => <Breadcrumb separator="slash" items={[{ label: 'Workspace' }, { label: 'Analytics' }]} />, code: `<Breadcrumb separator="slash" items={[{ label: 'Workspace' }, { label: 'Analytics' }]} />` },

@@ -121,7 +121,7 @@ const INITIAL_NOTIFS: NotifItem[] = [
     body: 'You were granted editor access to the Tokens & Components workspace.',
     time: '2m ago',
     unread: true,
-    avatar: '/images/avatar-maya.jpg',
+    avatar: './images/avatar-maya.jpg',
   },
   {
     id: 'n2',
@@ -130,7 +130,7 @@ const INITIAL_NOTIFS: NotifItem[] = [
     body: '"The new Boingoingoing physics spring feels awesome on mobile sheets!"',
     time: '18m ago',
     unread: true,
-    avatar: '/images/avatar-alex.jpg',
+    avatar: './images/avatar-alex.jpg',
   },
   {
     id: 'n3',
@@ -349,7 +349,7 @@ export const BrandLogosShowcase: React.FC = () => {
         </div>
         <div className="rounded-2xl border p-4 overflow-x-auto flex justify-center" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
           <img
-            src={sheet === 'tech' ? '/images/figma/brands-tech.png' : sheet === 'ai' ? '/images/figma/brands-ai.png' : '/images/figma/brands-social.png'}
+            src={sheet === 'tech' ? './images/figma/brands-tech.png' : sheet === 'ai' ? './images/figma/brands-ai.png' : './images/figma/brands-social.png'}
             alt="Figma Brand Logos"
             className="max-w-full h-auto rounded-lg"
           />
@@ -388,7 +388,7 @@ export const CryptoShowcase: React.FC = () => (
       <Badge tone="blue">807 Assets</Badge>
     </div>
     <div className="rounded-2xl border p-4 overflow-hidden" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
-      <img src="/images/figma/crypto-icons.png" alt="All 807 Figma Crypto Icons" className="w-full h-auto rounded-lg" />
+      <img src="./images/figma/crypto-icons.png" alt="All 807 Figma Crypto Icons" className="w-full h-auto rounded-lg" />
     </div>
   </div>
 );
@@ -447,7 +447,7 @@ export const EmojiShowcase: React.FC = () => {
       <Card padding="md" className="space-y-3" style={{ borderRadius: 'var(--cs-radius-large)' }}>
         <div className="text-[12px] font-semibold" style={{ color: 'var(--cs-label-secondary)' }}>Exact Figma Core Emoji Component Set</div>
         <div className="p-4 rounded-xl border inline-block" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
-          <img src="/images/figma/emojis-core.png" alt="Figma Core Emojis" className="h-auto max-w-full" />
+          <img src="./images/figma/emojis-core.png" alt="Figma Core Emojis" className="h-auto max-w-full" />
         </div>
       </Card>
 
@@ -473,7 +473,7 @@ export const FlagsShowcase: React.FC = () => (
       <Badge tone="blue">199 Countries</Badge>
     </div>
     <div className="rounded-2xl border p-4 overflow-hidden" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
-      <img src="/images/figma/country-flags.png" alt="All 796 Figma Country Flags" className="w-full h-auto rounded-lg" />
+      <img src="./images/figma/country-flags.png" alt="All 796 Figma Country Flags" className="w-full h-auto rounded-lg" />
     </div>
   </div>
 );
@@ -635,7 +635,7 @@ export const PaymentCardsShowcase: React.FC = () => (
       <Badge tone="blue">38 Networks</Badge>
     </div>
     <div className="rounded-2xl border p-5 overflow-hidden" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
-      <img src="/images/figma/payment-cards.png" alt="All 114 Figma Payment Method Cards" className="w-full h-auto rounded-lg" />
+      <img src="./images/figma/payment-cards.png" alt="All 114 Figma Payment Method Cards" className="w-full h-auto rounded-lg" />
     </div>
   </div>
 );
@@ -674,7 +674,7 @@ export const StatusShowcase: React.FC = () => {
           <Badge tone="blue">161 Variants</Badge>
         </div>
         <div className="rounded-2xl border p-4 overflow-hidden" style={{ backgroundColor: 'var(--cs-background-base)', borderColor: 'var(--cs-border-1)' }}>
-          <img src="/images/figma/status-icons.png" alt="All 161 Figma Status Variants" className="w-full h-auto rounded-lg" />
+          <img src="./images/figma/status-icons.png" alt="All 161 Figma Status Variants" className="w-full h-auto rounded-lg" />
         </div>
       </div>
 

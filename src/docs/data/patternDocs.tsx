@@ -361,10 +361,10 @@ export function ProductTile() {
 export function TeamRoster() {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <TeamMemberCard variant="modern" name="Noah Bennett" role="Lead Designer" avatarSrc="/images/avatar-alex.jpg" />
-      <TeamMemberCard variant="compact" name="Maya Lin" role="Staff Engineer" avatarSrc="/images/avatar-maya.jpg" />
-      <TeamMemberCard variant="brutalism" name="Daniel Johnson" role="Design Systems" avatarSrc="/images/avatar-daniel.jpg" />
-      <TeamMemberCard variant="morphism" name="Alex Rivera" role="Creative Director" avatarSrc="/images/avatar-alex.jpg" />
+      <TeamMemberCard variant="modern" name="Noah Bennett" role="Lead Designer" avatarSrc="./images/avatar-alex.jpg" />
+      <TeamMemberCard variant="compact" name="Maya Lin" role="Staff Engineer" avatarSrc="./images/avatar-maya.jpg" />
+      <TeamMemberCard variant="brutalism" name="Daniel Johnson" role="Design Systems" avatarSrc="./images/avatar-daniel.jpg" />
+      <TeamMemberCard variant="morphism" name="Alex Rivera" role="Creative Director" avatarSrc="./images/avatar-alex.jpg" />
     </div>
   );
 }`,
@@ -375,7 +375,7 @@ export function TeamRoster() {
       { name: 'dark', type: 'boolean', defaultVal: 'false', description: 'Switches between Light and Dark surface styling.' },
       { name: 'name / role / email / bio', type: 'string', defaultVal: 'Figma defaults', description: 'Member identity and bio copy.' },
       { name: 'skills', type: 'string[]', defaultVal: "['Web development', 'UI/UX']", description: 'Skill pill tags.' },
-      { name: 'avatarSrc', type: 'string', defaultVal: "'/images/avatar-alex.jpg'", description: 'Studio portrait image URL.' },
+      { name: 'avatarSrc', type: 'string', defaultVal: "'./images/avatar-alex.jpg'", description: 'Studio portrait image URL.' },
     ],
     Preview: () => {
       const [layout, setLayout] = useState<'vertical' | 'horizontal'>('vertical');
@@ -395,7 +395,7 @@ export function TeamRoster() {
           name: 'Noah Bennett',
           role: 'Principal Designer',
           email: 'noah@cornerstone.dev',
-          avatarSrc: '/images/avatar-alex.jpg',
+          avatarSrc: './images/avatar-alex.jpg',
           skills: ['Design Systems', 'UI/UX'],
         },
         {
@@ -404,7 +404,7 @@ export function TeamRoster() {
           name: 'Maya Lin',
           role: 'Staff Engineer',
           email: 'maya@cornerstone.dev',
-          avatarSrc: '/images/avatar-maya.jpg',
+          avatarSrc: './images/avatar-maya.jpg',
           skills: ['React', 'TypeScript'],
         },
         {
@@ -413,7 +413,7 @@ export function TeamRoster() {
           name: 'Daniel Johnson',
           role: 'Product Architect',
           email: 'daniel@cornerstone.dev',
-          avatarSrc: '/images/avatar-daniel.jpg',
+          avatarSrc: './images/avatar-daniel.jpg',
           skills: ['Tokens', 'Frontend'],
         },
         {
@@ -422,7 +422,7 @@ export function TeamRoster() {
           name: 'Alex Rivera',
           role: 'Creative Director',
           email: 'alex@cornerstone.dev',
-          avatarSrc: '/images/avatar-alex.jpg',
+          avatarSrc: './images/avatar-alex.jpg',
           skills: ['Brand', 'Motion'],
         },
       ];
@@ -1004,7 +1004,7 @@ export function LoginForm() {
                   <p className="text-[12.5px] mt-0.5" style={{ color: 'var(--cs-label-secondary)' }}>Update your public Cornerstone workspace identity.</p>
                 </div>
                 <div className="flex items-center gap-4 pb-2 border-b" style={{ borderColor: 'var(--cs-border-1)' }}>
-                  <Avatar name="Daniel Johnson" src="/images/avatar-daniel.jpg" size="lg" status="online" />
+                  <Avatar name="Daniel Johnson" src="./images/avatar-daniel.jpg" size="lg" status="online" />
                   <div className="space-y-1.5">
                     <div className="flex items-center gap-2">
                       <Button size="sm" variant="secondary">Change photo</Button>
@@ -1374,7 +1374,7 @@ export function MobileDrawerSheet() {
     tokensUsed: ['--cs-background-base', '--cs-layer-primary-1-default', '--cs-border-1', '--cs-radius-huge', '--cs-shadow-xl'],
     props: [
       { name: 'userName / userEmail', type: 'string', defaultVal: "'John Snow'", description: 'Header user identity.' },
-      { name: 'avatarSrc', type: 'string', defaultVal: "'/images/avatar-daniel.jpg'", description: 'Avatar image URL.' },
+      { name: 'avatarSrc', type: 'string', defaultVal: "'./images/avatar-daniel.jpg'", description: 'Avatar image URL.' },
       { name: 'activeId', type: 'string', defaultVal: "'home'", description: 'Active navigation item ID.' },
     ],
     Preview: () => <FloatingActionSheet userName="John Snow" userEmail="Johnsnow@voit.io" />,
